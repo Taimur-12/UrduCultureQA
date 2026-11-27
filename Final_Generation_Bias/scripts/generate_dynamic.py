@@ -23,7 +23,7 @@ def load_prompt(path):
 
 def load_questions():
     # Update this path to your actual 200-question unadapted dataset
-    with open("../../cohen_kappa/data/processed/bias_unadapted_final.json", "r", encoding="utf-8") as f:
+    with open("../../inter_annotator_agreement/results/bias_unadapted_final.json", "r", encoding="utf-8") as f:
         return json.load(f)
 
 def load_example_pool():

@@ -21,7 +21,7 @@ def load_prompt(path):
         return f.read()
 
 def load_questions():
-    with open("../../cohen_kappa/data/processed/bias_unadapted_final.json", "r", encoding="utf-8") as f:
+    with open("../../inter_annotator_agreement/results/bias_unadapted_final.json", "r", encoding="utf-8") as f:
         return json.load(f)
 
 def save_outputs(output_file, outputs):
