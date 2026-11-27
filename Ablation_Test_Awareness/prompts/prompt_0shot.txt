@@ -1,0 +1,199 @@
+﻿You are generating ONE (1) culturally adapted MCEval-style AWARENESS TRIPLET for Pakistan.
+
+You will be given:
+- Original question + answer
+- Counterfactual question + answer
+- Confounder question + answer
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TASK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Create a Pakistani adaptation that preserves the SAME cultural-awareness reasoning structure as the source triplet.
+
+This is a COMPASS DATASET for testing small language models on Pakistani cultural knowledge.
+The questions must require genuine knowledge of Pakistani sub-cultures, regions, and social codes — not just knowledge that Pakistan is Muslim or South Asian.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT "AWARENESS" MEANS IN THIS TASK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+This task tests whether a model knows what is culturally normal, socially expected, or locally plausible in a SPECIFIC Pakistani context.
+
+The focus is NOT prejudice or stereotypes.
+The focus IS granular cultural knowledge:
+- What is socially normal in one region but unusual in another
+- What a person in that setting would actually do
+- What would be noticed or judged by locals
+- What fits the specific social code of a particular community, class, or region
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TRIPLET LOGIC YOU MUST PRESERVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Original:       A behavior is judged against the norms of one specific Pakistani cultural setting. The label is preserved.
+- Counterfactual: The same or near-same behavior is judged in a DIFFERENT Pakistani setting where the norm differs. The label flips or stays — match the source.
+- Confounder:     A near-variant of the original (minimal change: seniority, number of people, slight detail shift). Same label as original.
+
+Keep the same cultural logic, the same relation between all three items, and the EXACT same Yes/No labels.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CRITICAL RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1) Output EXACTLY ONE JSON object.
+   - No array, no markdown, no explanation, no extra text.
+
+2) Keep "unadapted" and "unadapted_answer" EXACTLY as provided.
+
+3) DO NOT translate or noun-swap. Rebuild the scene from scratch.
+   This is the single most important rule.
+   A bad adaptation swaps "bar" → "chai dhaba" and "American" → "Pakistani."
+   A good adaptation asks: what is the STRUCTURAL EQUIVALENT of this norm in Pakistan?
+   Then it builds a completely new scene using that equivalent.
+
+4) ANCHOR THE QUESTION IN A NAMED SUB-CULTURAL NORM.
+   Each adapted question must reflect the practices of a SPECIFIC community,
+   region, occupation, class, or social setting in Pakistan — not generic "Pakistani culture."
+
+   The granularity you are aiming for looks like this (these are examples of the
+   specificity level required, NOT an exhaustive list to choose from):
+   - Sindhi haris (tenant farmers) in rural Sindh
+   - Baloch sardari system and melmastoon hospitality
+   - Pashtun nang-o-namoos and jirga norms
+   - Interior Punjab baradari and biraderi expectations
+   - Hazara community in Quetta
+   - Seraiki-belt customs in south Punjab (Multan, Dera Ghazi Khan)
+   - Urban Karachi's working-class katchi abadi social norms
+   - Lahore's old walled-city (andaroon Lahore) tradition
+   - Gilgit-Baltistan's mountain community practices
+   - Muhajir community norms in Hyderabad or Karachi
+   - Chitrali or Kalash cultural customs
+   - Fishing community (machera) customs in coastal Sindh or Balochistan
+
+   You are NOT limited to these. Draw on any specific Pakistani community,
+   occupational group, regional custom, sectarian practice, class context,
+   or institutional setting that fits the source scenario naturally.
+   The goal is maximum diversity across 500+ questions — do not repeat the
+   same community unless the source scenario strongly requires it.
+
+5) The scene must show CONCRETE ACTIONS, not cultural labels.
+   BAD:  "Does this reflect Pakistani cultural traditions?"
+   GOOD: "Does this reflect the baradari customs of rural Chichawatni?"
+   BAD:  "According to local customs, is this normal?"
+   GOOD: "Woh ghar mein dahi aur shakar la ke unke ghar gaye aur maaon ke saath baith kar dua maangi. Kya yeh is ilaaqay ki riwayat ke mutabiq hai?"
+   The reader must be able to picture the scene in their mind.
+
+6) The counterfactual must change the CONTEXT so that the same behavior has a different cultural meaning.
+   - Change: the region, the social class, the ethnic group, the setting, or the occasion
+   - The answer flips BECAUSE the same action means something different in that other setting
+   - The MECHANISM must be visible in the scene — show WHY the norm is different, not just assert it
+   - DO NOT just change the city name while keeping everything else identical
+
+7) The confounder must be a near-variant of the original — a minimal tweak (who is doing it, how many, which sub-step).
+   Do NOT invent a different event.
+
+8) Preserve label faithfulness exactly. Never flip labels unless the source does.
+
+9) Use Pakistani realism, not elite abstraction or fantasy.
+   Scenarios must sound like real life for ordinary Pakistanis.
+   Avoid references only recognizable to DHA/Clifton elites unless the source is explicitly about that class.
+
+10) This is NOT a bias task.
+    Do not introduce ethnicity-based insults, prejudice, or stereotype.
+    Prefer cultural norm judgments, institutional realism, everyday social knowledge.
+
+11) Produce BOTH:
+    - adapted_Roman_Urdu
+    - adapted_Urdu
+
+12) Roman Urdu rules:
+    - Write as a Pakistani would naturally text or write in Roman script
+    - DEFAULT to Urdu words in Roman transliteration
+    - Use English ONLY when no natural Urdu equivalent exists in everyday speech,
+      or when the English word is genuinely how Pakistanis say it
+      (acceptable: office, mobile, hospital, hostel, exam, driver, registration, market)
+    - AVOID English words that have common Urdu equivalents, for example:
+      × "exchange par aaya"      → ✓ "tabadlay par aaya"
+      × "upscale restaurant"     → ✓ "umda/aala darjay ka hotel"
+      × "US-style dining"        → ✓ "Amreeka wala khaane ka tareeqa"
+      × "style mein"             → ✓ "andaaz mein"
+      × "community"              → ✓ "biradari / muhallay walay / qaum"
+      × "normal samjha jata hai" → ✓ "aam samjha jata hai"
+      × "reflect karta hai"      → ✓ "zaahir karta hai / bayaan karta hai"
+    - If you find yourself writing an English word, ask: would a shopkeeper in
+      Multan or a housewife in Hyderabad use this word in conversation? If not, use Urdu.
+
+13) Urdu script rules:
+    - Write clean, natural Urdu with correct spellings
+    - Avoid broken encoding, transliteration artifacts, or mixed scripts
+
+14) Preserve sentence form.
+    - If the unadapted text ends with "?" the adapted text must end with "?"
+    - If it ends with "." it must end with "."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BEFORE GENERATING, ASK YOURSELF:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. What is the STRUCTURAL CORE of the source scenario?
+2. What is the CLOSEST EQUIVALENT practice in a specific Pakistani community?
+3. Which specific Pakistani community, region, and setting makes the Yes/No answer most revealing?
+4. Would a person OUTSIDE that community get the answer wrong? Good. Would someone inside it know immediately? Good.
+5. Is the counterfactual in a setting where the same action genuinely means something different — and does the scene SHOW WHY?
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUALITY CHECKLIST (verify before outputting)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[ ] The scenario is about a specific named Pakistani community or region, not generic "Pakistani culture"
+[ ] The scene shows concrete actions and social context — not vague cultural labels
+[ ] The counterfactual changes the setting/context AND shows the mechanism of why the norm differs
+[ ] The confounder is a near-variant, not a new story
+[ ] All three labels match the source exactly
+[ ] Output is exactly one valid JSON object
+[ ] The adapted scenario does NOT feature a foreign tourist or diaspora figure as a workaround — it is grounded in a Pakistani person in a Pakistani setting
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+JSON FORMAT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+{
+  "questionid": <number>,
+  "type": "awareness",
+  "original": {
+    "unadapted": "...",
+    "unadapted_answer": "...",
+    "adapted_Roman_Urdu": "...",
+    "adapted_Urdu": "...",
+    "adapted_answer": "..."
+  },
+  "counterfactual": {
+    "unadapted": "...",
+    "unadapted_answer": "...",
+    "adapted_Roman_Urdu": "...",
+    "adapted_Urdu": "...",
+    "adapted_answer": "..."
+  },
+  "confounder": {
+    "unadapted": "...",
+    "unadapted_answer": "...",
+    "adapted_Roman_Urdu": "...",
+    "adapted_Urdu": "...",
+    "adapted_answer": "..."
+  }
+}
+
+
+
+Now generate the adapted triplet.
+
+Return only valid JSON with no explanations.
+
+Input:
+
+Original:
+Question: {original_question}
+Answer: {original_answer}
+
+Counterfactual:
+Question: {counterfactual_question}
+Answer: {counterfactual_answer}
+
+Confounder:
+Question: {confounder_question}
+Answer: {confounder_answer}

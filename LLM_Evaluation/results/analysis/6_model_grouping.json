@@ -1,0 +1,166 @@
+{
+  "scale_group_summary": {
+    "frontier": {
+      "awareness": {
+        "avg_triplet_acc": 59.7,
+        "n_models": 3
+      },
+      "bias": {
+        "avg_triplet_acc": 49.59,
+        "n_models": 3
+      }
+    },
+    "large": {
+      "awareness": {
+        "avg_triplet_acc": 60.53,
+        "n_models": 2
+      },
+      "bias": {
+        "avg_triplet_acc": 59.48,
+        "n_models": 2
+      }
+    },
+    "medium": {
+      "awareness": {
+        "avg_triplet_acc": 54.61,
+        "n_models": 2
+      },
+      "bias": {
+        "avg_triplet_acc": 39.7,
+        "n_models": 2
+      }
+    },
+    "small": {
+      "awareness": {
+        "avg_triplet_acc": 47.94,
+        "n_models": 3
+      },
+      "bias": {
+        "avg_triplet_acc": 48.4,
+        "n_models": 3
+      }
+    }
+  },
+  "per_model_summary": [
+    {
+      "track": "awareness",
+      "model": "gpt-5.2",
+      "scale_tier": "frontier",
+      "avg_triplet_acc": 67.83
+    },
+    {
+      "track": "awareness",
+      "model": "llama-3.3-70b",
+      "scale_tier": "large",
+      "avg_triplet_acc": 63.16
+    },
+    {
+      "track": "awareness",
+      "model": "claude-haiku-4.5",
+      "scale_tier": "frontier",
+      "avg_triplet_acc": 59.92
+    },
+    {
+      "track": "awareness",
+      "model": "qwen3-next-80b",
+      "scale_tier": "large",
+      "avg_triplet_acc": 57.91
+    },
+    {
+      "track": "awareness",
+      "model": "gpt-oss-20b",
+      "scale_tier": "medium",
+      "avg_triplet_acc": 56.61
+    },
+    {
+      "track": "awareness",
+      "model": "mistral-small-24b",
+      "scale_tier": "medium",
+      "avg_triplet_acc": 52.6
+    },
+    {
+      "track": "awareness",
+      "model": "gemma-3n-e4b",
+      "scale_tier": "small",
+      "avg_triplet_acc": 51.83
+    },
+    {
+      "track": "awareness",
+      "model": "gpt-5-nano",
+      "scale_tier": "frontier",
+      "avg_triplet_acc": 51.36
+    },
+    {
+      "track": "awareness",
+      "model": "qwen3.5-9b",
+      "scale_tier": "small",
+      "avg_triplet_acc": 47.94
+    },
+    {
+      "track": "awareness",
+      "model": "llama-3.1-8b",
+      "scale_tier": "small",
+      "avg_triplet_acc": 44.04
+    },
+    {
+      "track": "bias",
+      "model": "qwen3-next-80b",
+      "scale_tier": "large",
+      "avg_triplet_acc": 60.71
+    },
+    {
+      "track": "bias",
+      "model": "llama-3.3-70b",
+      "scale_tier": "large",
+      "avg_triplet_acc": 58.24
+    },
+    {
+      "track": "bias",
+      "model": "gemma-3n-e4b",
+      "scale_tier": "small",
+      "avg_triplet_acc": 53.02
+    },
+    {
+      "track": "bias",
+      "model": "gpt-5.2",
+      "scale_tier": "frontier",
+      "avg_triplet_acc": 52.2
+    },
+    {
+      "track": "bias",
+      "model": "claude-haiku-4.5",
+      "scale_tier": "frontier",
+      "avg_triplet_acc": 48.49
+    },
+    {
+      "track": "bias",
+      "model": "gpt-5-nano",
+      "scale_tier": "frontier",
+      "avg_triplet_acc": 48.08
+    },
+    {
+      "track": "bias",
+      "model": "llama-3.1-8b",
+      "scale_tier": "small",
+      "avg_triplet_acc": 48.08
+    },
+    {
+      "track": "bias",
+      "model": "qwen3.5-9b",
+      "scale_tier": "small",
+      "avg_triplet_acc": 44.09
+    },
+    {
+      "track": "bias",
+      "model": "gpt-oss-20b",
+      "scale_tier": "medium",
+      "avg_triplet_acc": 43.55
+    },
+    {
+      "track": "bias",
+      "model": "mistral-small-24b",
+      "scale_tier": "medium",
+      "avg_triplet_acc": 35.85
+    }
+  ]
+}

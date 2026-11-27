@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Leaderboard — Awareness Track (847 triplets). Orig\%, CF\%, Conf\% are individual question accuracies; Triplet\% requires all three correct. Anchor Gap = Orig\%$-$CF\% (positive = answer anchoring). Scores averaged across Roman Urdu and Urdu script.}
+\label{tab:leaderboard_awareness}
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Model} & \textbf{Scale} & \textbf{Orig\%} & \textbf{CF\%} & \textbf{Conf\%} & \textbf{Triplet\%} & \textbf{Anchor Gap} \\
+\midrule
+GPT-5.2 & frontier & 86.0 & 86.0 & 83.8 & \textbf{67.8} & +0.1 \\
+LLaMA-3.3-70B & large & 82.3 & 86.8 & 79.0 & \textbf{63.2} & -4.5 \\
+Claude-Haiku-4.5 & frontier & 81.8 & 83.0 & 78.4 & \textbf{59.9} & -1.2 \\
+Qwen3-Next-80B & large & 84.1 & 78.8 & 80.7 & \textbf{57.9} & +5.4 \\
+GPT-OSS-20B & medium & 82.2 & 79.7 & 79.6 & \textbf{56.6} & +2.5 \\
+Mistral-Small-24B & medium & 71.6 & 86.4 & 67.9 & \textbf{52.6} & -14.8 \\
+Gemma-3n-E4B & small & 88.7 & 65.2 & 86.1 & \textbf{51.8} & +23.5 \\
+GPT-5-Nano & frontier & 76.2 & 81.7 & 73.8 & \textbf{51.4} & -5.5 \\
+Qwen3.5-9B & small & 65.9 & 90.4 & 61.8 & \textbf{47.9} & -24.4 \\
+LLaMA-3.1-8B & small & 70.5 & 76.5 & 69.7 & \textbf{44.0} & -6.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

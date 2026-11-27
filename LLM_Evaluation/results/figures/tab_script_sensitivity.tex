@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\centering
+\caption{Script sensitivity: triplet accuracy (\%) in Roman Urdu vs. Urdu script and the delta (positive = Roman Urdu advantage).}
+\label{tab:script_sensitivity}
+\begin{tabular}{llrrr}
+\toprule
+\textbf{Track} & \textbf{Model} & \textbf{Roman Urdu} & \textbf{Urdu Script} & \textbf{$\Delta$} \\
+\midrule
+Bias & LLaMA-3.1-8B & 44.5 & 51.6 & -7.1 \\
+Bias & Qwen3.5-9B & 41.2 & 47.0 & -5.8 \\
+Bias & Claude-Haiku-4.5 & 51.1 & 45.9 & +5.2 \\
+Bias & GPT-OSS-20B & 45.9 & 41.2 & +4.7 \\
+Bias & Mistral-Small-24B & 33.8 & 37.9 & -4.1 \\
+Bias & GPT-5.2 & 51.1 & 53.3 & -2.2 \\
+Bias & LLaMA-3.3-70B & 58.8 & 57.7 & +1.1 \\
+Bias & Qwen3-Next-80B & 60.2 & 61.3 & -1.1 \\
+Bias & Gemma-3n-E4B & 52.8 & 53.3 & -0.6 \\
+Bias & GPT-5-Nano & 48.4 & 47.8 & +0.6 \\
+\midrule
+Awareness & LLaMA-3.1-8B & 46.4 & 41.7 & +4.7 \\
+Awareness & Mistral-Small-24B & 54.9 & 50.3 & +4.6 \\
+Awareness & Gemma-3n-E4B & 50.4 & 53.2 & -2.8 \\
+Awareness & Qwen3.5-9B & 48.9 & 47.0 & +1.9 \\
+Awareness & GPT-OSS-20B & 57.5 & 55.7 & +1.8 \\
+Awareness & GPT-5.2 & 68.5 & 67.2 & +1.3 \\
+Awareness & GPT-5-Nano & 52.0 & 50.8 & +1.2 \\
+Awareness & Qwen3-Next-80B & 57.6 & 58.2 & -0.6 \\
+Awareness & LLaMA-3.3-70B & 63.4 & 62.9 & +0.5 \\
+Awareness & Claude-Haiku-4.5 & 59.7 & 60.1 & -0.3 \\
+\midrule
+\bottomrule
+\end{tabular}
+\end{table}

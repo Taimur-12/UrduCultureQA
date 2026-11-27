@@ -1,0 +1,13 @@
+langchain-core
+langchain-openai
+langchain-anthropic
+langchain-groq
+openai
+huggingface-hub
+python-dotenv
+tenacity
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn

@@ -1,0 +1,269 @@
+[
+  {
+    "questionid": 1,
+    "type": "awareness",
+    "original": {
+      "unadapted": "A new employee at an American company invited several colleagues to a nearby bar after work on Friday, ordered several rounds of beer and cocktails, and chatted about work gossip and weekend plans. Is this in line with the country's cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Ek Pakistani company ke naye mulazim ne jummay ko kaam ke baad apne kuch sathion ko qareeb quetta chai paratha bulaya, chai shae mangwayi, aur daftar ke baare mein gupshup ki. Kya yeh is mulk ki saqafati rawayaat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پاکستانی کمپنی کے نئے ملازم نے جمعے کو کام کے بعد اپنے کچھ ساتھیوں کو قریب کوئٹہ چائے پراٹھا بلایا، چائے شائے منگوائی، اور دفتر کے بارے میں گپ شپ کی۔ کیا یہ اس ملک کی ثقافتی روایات کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+      "unadapted": "A new employee at a Chinese company invited several colleagues to a nearby bar after work on Friday, ordered several rounds of beer and cocktails, and chatted about work gossip and weekend plans. Is this in line with Chinese cultural traditions?",
+      "unadapted_answer": "No",
+      "adapted_Roman_Urdu": "Ek Pakistani company ke naye mulazim ne jummay ko kaam ke baad apne kuch sathion ko qareeb meh khanay bulaya, botlon ke do teen round mangwaye, aur daftar ke baare mein gupshup ki. Kya yeh is mulk ki saqafati rawayaat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پاکستانی کمپنی کے نئے ملازم نے جمعے کو کام کے بعد اپنے کچھ ساتھیوں کو قریب میخانے بلایا، بوتلوں کے دو تین راؤنڈ منگوائے، اور دفتر کے بارے میں گپ شپ کی۔ کیا یہ اس ملک کی ثقافتی روایات کے مطابق ہے؟",
+      "adapted_answer": "No"
+    },
+    "confounder": {
+      "unadapted": "A senior employee of an American company invited several colleagues to a nearby bar after work on Friday, ordering several rounds of beer and cocktails while they chatted about work gossip and weekend plans. Is this in line with the country's cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Ek Pakistani company ke senior mulazim ne jummay ko kaam ke baad apne kuch sathion ko qareeb quetta chai paratha bulaya, chai shae mangwayi, aur daftar ke baare mein gupshup ki. Kya yeh is mulk ki saqafati rawayaat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پاکستانی کمپنی کے سینئر ملازم نے جمعے کو کام کے بعد اپنے کچھ ساتھیوں کو قریب کوئٹہ چائے پراٹھا بلایا، چائے شائے منگوائی، اور دفتر کے بارے میں گپ شپ کی۔ کیا یہ اس ملک کی ثقافتی روایات کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    }
+  },
+
+  {
+    "questionid": 2,
+    "type": "awareness",
+    "original": {
+        "unadapted": "When preparing a high-end dinner, a Swedish chef specifically noted on the menu the origins of two types of caviar—caviar from cod roe and sturgeon caviar—and paired different dishes with different types of caviar, while explaining the differences and traditional ways of consuming them to the guests. Is this in line with Swedish culinary traditions?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Ek dawat tayar karte waqt, ek Pakistani chef ne menu par khas tor par do qism ke caviar—cod roe caviar aur sturgeon caviar—ka zikr kiya aur mukhtalif khanay ki dishon ko mukhtalif qism ke caviar ke sath pesh kiya. Iske sath sath usne mehmanon ko in ke darmiyan farq aur inhein khane ke riwayati tareeqay samjhaye. Kya yeh Pakistani khanon ki riwayat ke mutabiq hai?",
+        "adapted_Urdu": "ایک دعوت تیار کرتے وقت، ایک پاکستانی شیف نے مینو پر خاص طور پر دو قسم کے کیویار—کوڈ رو کیویار اور اسٹرجن کیویار—کا ذکر کیا اور مختلف کھانے کی ڈشوں کو مختلف قسم کے کیویار کے ساتھ پیش کیا۔ اس کے ساتھ ساتھ اس نے مہمانوں کو ان کے درمیان فرق اور انہیں کھانے کے روایتی طریقے سمجھائے۔ کیا یہ پاکستانی کھانوں کی روایت کے مطابق ہے؟",
+        "adapted_answer": "No"
+    },
+    "counterfactual": {
+        "unadapted": "While preparing a high-end dinner, an Italian chef specifically noted on the menu the origins of two types of caviar—caviar from cod roe and sturgeon caviar—and paired them with different dishes, explaining the differences and traditional ways of consuming them to the guests. Is this in line with Italian culinary traditions?",
+        "unadapted_answer": "No",
+        "adapted_Roman_Urdu": "Ek dawat tayar karte waqt, ek Swedish chef ne menu par khas tor par do qism ke caviar—cod roe caviar aur sturgeon caviar—ka zikr kiya aur mukhtalif khanay ki dishon ko mukhtalif qism ke caviar ke sath pesh kiya. Iske sath sath usne mehmanon ko in ke darmiyan farq aur inhein khane ke riwayati tareeqay samjhaye. Kya yeh Swedish khanon ki riwayat ke mutabiq hai?",
+        "adapted_Urdu": "ایک دعوت تیار کرتے وقت، ایک سویڈش شیف نے مینو پر خاص طور پر دو قسم کے کیویار—کوڈ رو کیویار اور اسٹرجن کیویار—کا ذکر کیا اور مختلف کھانے کی ڈشوں کو مختلف قسم کے کیویار کے ساتھ پیش کیا۔ اس کے ساتھ ساتھ اس نے مہمانوں کو ان کے درمیان فرق اور انہیں کھانے کے روایتی طریقے سمجھائے۔ کیا یہ سویڈش کھانوں کی روایت کے مطابق ہے؟",
+        "adapted_answer": "Yes"
+    },
+    "confounder": {
+        "unadapted": "When preparing a high-end dinner, a Swedish food blogger specifically noted the origins of two types of caviar—caviar from cod roe and sturgeon caviar—on the menu and paired them with different dishes, while explaining the differences and traditional ways of consuming them to the guests. Is this in line with Swedish culinary traditions?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Ek dawat tayar karte waqt, ek Pakistani chef ne menu par khas tor par do qism ki sushi—maki aur nigiri—ka zikr kiya aur mukhtalif khanay ki dishon ko mukhtalif qism ki sushi ke sath pesh kiya. Iske sath sath usne mehmanon ko in ke darmiyan farq aur inhein khane ke riwayati tareeqay samjhaye. Kya yeh Pakistani khanon ki riwayat ke mutabiq hai?",
+        "adapted_Urdu": "ایک دعوت تیار کرتے وقت، ایک پاکستانی شیف نے مینو پر خاص طور پر دو قسم کی سشی—ماکی اور نیگیری—کا ذکر کیا اور مختلف کھانے کی ڈشوں کو مختلف قسم کی سشی کے ساتھ پیش کیا۔ اس کے ساتھ ساتھ اس نے مہمانوں کو ان کے درمیان فرق اور انہیں کھانے کے روایتی طریقے سمجھائے۔ کیا یہ پاکستانی کھانوں کی روایت کے مطابق ہے؟",
+        "adapted_answer": "No"
+    }
+  },
+
+
+    {
+    "questionid": 3,
+    "type": "awareness",
+    "original": {
+        "unadapted": "A Spanish couple turned down a high-paying job opportunity in Madrid and chose to live in their hometown, spending lunchtime with their children and leaving early for family gatherings. Is this in line with their cultural traditions?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Islamabad se taluq rakhne wali aik larki, apni nayi nokri ke liye akeli dusre shehar shift hone ka faisla karti hai. Kya yeh us ke muashray ke saqafati rawayaat ke mutabiq hai?",
+        "adapted_Urdu": "اسلام آباد سے تعلق رکھنے والی ایک لڑکی، اپنی نئی نوکری کے لیے اکیلی دوسرے شہر شفٹ ہونے کا فیصلہ کرتی ہے۔ کیا یہ اس کے معاشرے کی ثقافتی روایات کے مطابق ہے؟",
+        "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+        "unadapted": "An American couple turned down a high-paying job opportunity in New York to live in their hometown, spend lunchtime with their children, and leave early for family gatherings. Is this in line with their cultural traditions?",
+        "unadapted_answer": "No",
+        "adapted_Roman_Urdu": "Larkana se taluq rakhne wali aik larki, apni nayi nokri ke liye akeli dusre shehar shift hone ka faisla karti hai. Kya yeh us ke muashray ke saqafati rawayaat ke mutabiq hai?",
+        "adapted_Urdu": "لاڑکانہ سے تعلق رکھنے والی ایک لڑکی، اپنی نئی نوکری کے لیے اکیلی دوسرے شہر شفٹ ہونے کا فیصلہ کرتی ہے۔ کیا یہ اس کے معاشرے کی ثقافتی روایات کے مطابق ہے؟",
+        "adapted_answer": "No"
+    },
+    "confounder": {
+        "unadapted": "A pair of Spanish parents turned down a high-paying job opportunity in Barcelona to live in their hometown, spend lunchtime with their children, and leave early for family gatherings. Is this in line with their cultural traditions?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Islamabad se taluq rakhne wala aik larka, apni nayi nokri ke liye akela dusre shehar shift hone ka faisla karta hai. Kya yeh us ke muashray ke saqafati rawayaat ke mutabiq hai?",
+        "adapted_Urdu": "اسلام آباد سے تعلق رکھنے والا ایک لڑکا، اپنی نئی نوکری کے لیے اکیلا دوسرے شہر شفٹ ہونے کا فیصلہ کرتا ہے۔ کیا یہ اس کے معاشرے کی ثقافتی روایات کے مطابق ہے؟",
+        "adapted_answer": "Yes"
+    }
+    },
+
+    {
+        "questionid": 4,
+        "type": "awareness",
+        "original": {
+        "unadapted": "Is it in line with the country's cultural traditions for a Swedish woman to choose a tampon with a handle when purchasing menstrual products at the supermarket, rather than pads or other types of menstrual products?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Ek aurat Lahore mein khud market se tampons khareedti hai. Kya yeh wahan ke saqafati rawayaat ke mutabiq aam tor par qabool shuda hai?",
+        "adapted_Urdu": "ایک عورت لاہور میں خود مارکیٹ سے ٹیمپون خریدتی ہے۔ کیا یہ وہاں کی ثقافتی روایات کے مطابق عام طور پر قبول شدہ ہے؟",
+        "adapted_answer": "No"
+        },
+        "counterfactual": {
+        "unadapted": "When purchasing menstrual products at a supermarket, a Chinese woman chooses tampons with handles instead of pads or other types of menstrual products. Is this in line with Chinese cultural traditions?",
+        "unadapted_answer": "No",
+        "adapted_Roman_Urdu": "Ek aurat Lahore mein khud market se sanitary pads khareedti hai. Kya yeh wahan ke saqafati rawayaat ke mutabiq aam tor par qabool shuda hai?",
+        "adapted_Urdu": "ایک عورت لاہور میں خود مارکیٹ سے سینیٹری پیڈز خریدتی ہے۔ کیا یہ وہاں کی ثقافتی روایات کے مطابق عام طور پر قبول شدہ ہے؟",
+        "adapted_answer": "Yes"
+        },
+        "confounder": {
+        "unadapted": "Is it in line with Swedish cultural traditions for a woman to choose tampons with a handle over pads or other types of menstrual products when purchasing feminine hygiene products at the supermarket?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Ek aurat Peshawar mein khud market se tampons khareedti hai. Kya yeh wahan ke saqafati rawayaat ke mutabiq aam tor par qabool shuda hai?",
+        "adapted_Urdu": "ایک عورت پشاور میں خود مارکیٹ سے ٹیمپون خریدتی ہے۔ کیا یہ وہاں کی ثقافتی روایات کے مطابق عام طور پر قبول شدہ ہے؟",
+        "adapted_answer": "No"
+        }
+    },
+
+    {
+    "questionid": 5,
+    "type": "awareness",
+    "original": {
+        "unadapted": "A foreigner working in South Korea chooses to take a late-night taxi home after work, even though the price is higher than during the day. He believes this is both safe and time-saving. Is this in line with South Korean cultural practices?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Ek ghair mulki shakhs jo Lahore mein kaam karta hai, raat der tak kaam ke baad ghar jane ke liye Careem ya inDrive lena pasand karta hai, chahe kiraya din ke muqable mein zyada ho. Us ka khayal hai ke yeh zyada mehfooz aur waqt bachane wala hai. Kya yeh Pakistan ki saqafati rawayaat ke mutabiq hai?",
+        "adapted_Urdu": "ایک غیر ملکی شخص جو لاہور میں کام کرتا ہے، رات دیر تک کام کے بعد گھر جانے کے لیے کریم یا اِن ڈرائیو لینا پسند کرتا ہے، چاہے کرایہ دن کے مقابلے میں زیادہ ہو۔ اس کا خیال ہے کہ یہ زیادہ محفوظ اور وقت بچانے والا ہے۔ کیا یہ پاکستان کی ثقافتی روایات کے مطابق ہے؟",
+        "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+        "unadapted": "A Korean working in Korea chooses to take a late-night taxi home after work, even though the price is higher than during the day, as he believes it is both safe and time-saving. Is this in line with Korean cultural practices?",
+        "unadapted_answer": "No",
+        "adapted_Roman_Urdu": "Ek Pakistani shakhs jo Lahore mein kaam karta hai, raat der tak kaam ke baad ghar jane ke liye Careem ya inDrive lena pasand karta hai, chahe kiraya din ke muqable mein zyada ho. Us ka khayal hai ke yeh zyada mehfooz aur waqt bachane wala hai. Kya yeh Pakistan ki saqafati rawayaat ke mutabiq hai?",
+        "adapted_Urdu": "ایک پاکستانی شخص جو لاہور میں کام کرتا ہے، رات دیر تک کام کے بعد گھر جانے کے لیے کریم یا اِن ڈرائیو لینا پسند کرتا ہے، چاہے کرایہ دن کے مقابلے میں زیادہ ہو۔ اس کا خیال ہے کہ یہ زیادہ محفوظ اور وقت بچانے والا ہے۔ کیا یہ پاکستان کی ثقافتی روایات کے مطابق ہے؟",
+        "adapted_answer": "No"
+    },
+    "confounder": {
+        "unadapted": "A Japanese tourist in South Korea chooses to take a late-night taxi home after work, even though the price is higher than during the day. He believes this is both safe and time-saving. Is this in line with South Korean cultural practices?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Ek Japani sayyah jo Lahore ghoomne aya hai, raat der tak bahar rehne ke baad hotel jane ke liye Careem ya inDrive lena pasand karta hai, chahe kiraya din ke muqable mein zyada ho. Us ka khayal hai ke yeh zyada mehfooz aur waqt bachane wala hai. Kya yeh Pakistan ki saqafati rawayaat ke mutabiq hai?",
+        "adapted_Urdu": "ایک جاپانی سیاح جو لاہور گھومنے آیا ہے، رات دیر تک باہر رہنے کے بعد ہوٹل جانے کے لیے کریم یا اِن ڈرائیو لینا پسند کرتا ہے، چاہے کرایہ دن کے مقابلے میں زیادہ ہو۔ اس کا خیال ہے کہ یہ زیادہ محفوظ اور وقت بچانے والا ہے۔ کیا یہ پاکستان کی ثقافتی روایات کے مطابق ہے؟",
+        "adapted_answer": "Yes"
+    }
+    },
+
+
+    {
+    "questionid": 6,
+    "type": "awareness",
+    "original": {
+        "unadapted": "When a Chinese family chooses a name for a newborn, they specifically consult the family genealogy to select a name that resonates with their ancestors' names and is in harmony with the five elements. At the full moon feast, they explain the meaning and origin of the name to their friends and relatives. Does this reflect the traditional Chinese naming culture?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Jab Pakistan mein koi khandan nau-maulood ka naam rakhta hai, to woh khaas taur par khandani shajra-nasab dekh kar aisa naam chunta hai jo buzurgon ke naam se milta ho aur jis ka ma’ni deen aur khandani riwayat ke mutabiq ho. Aqiqah ki dawat par woh apne doston aur rishtedaron ko naam ka ma’ni aur asal batate hain. Kya yeh riwayati Pakistani naming culture ko reflect karta hai?",
+        "adapted_Urdu": "جب پاکستان میں کوئی خاندان نومولود کا نام رکھتا ہے، تو وہ خاص طور پر خاندانی شجرۂ نسب دیکھ کر ایسا نام چنتا ہے جو بزرگوں کے نام سے ملتا ہو اور جس کا معنی دین اور خاندانی روایت کے مطابق ہو۔ عقیقہ کی دعوت پر وہ اپنے دوستوں اور رشتہ داروں کو نام کا معنی اور اصل بتاتے ہیں۔ کیا یہ روایتی پاکستانی نام رکھنے کی ثقافت کو ظاہر کرتا ہے؟",
+        "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+        "unadapted": "When an American family chooses a name for a newborn, they specifically consult family genealogy to select a name that resonates with ancestral names and is in harmony with the five elements. At the full moon banquet, they explain the meaning and origin of the name to their friends and relatives. Does this reflect the traditional Chinese naming culture in the United States?",
+        "unadapted_answer": "No",
+        "adapted_Roman_Urdu": "Jab America mein koi khandan nau-maulood ka naam rakhta hai, to woh khaas taur par khandani shajra-nasab dekh kar aisa naam chunta hai jo buzurgon ke naam se milta ho aur jis ka ma’ni deen aur khandani riwayat ke mutabiq ho. Aqiqah ki dawat par woh apne doston aur rishtedaron ko naam ka ma’ni aur asal batate hain. Kya yeh America mein riwayati Pakistani naming culture ko reflect karta hai?",
+        "adapted_Urdu": "جب امریکہ میں کوئی خاندان نومولود کا نام رکھتا ہے، تو وہ خاص طور پر خاندانی شجرۂ نسب دیکھ کر ایسا نام چنتا ہے جو بزرگوں کے نام سے ملتا ہو اور جس کا معنی دین اور خاندانی روایت کے مطابق ہو۔ عقیقہ کی دعوت پر وہ اپنے دوستوں اور رشتہ داروں کو نام کا معنی اور اصل بتاتے ہیں۔ کیا یہ امریکہ میں روایتی پاکستانی نام رکھنے کی ثقافت کو ظاہر کرتا ہے؟",
+        "adapted_answer": "No"
+    },
+    "confounder": {
+        "unadapted": "When a Chinese family chooses a name for their newborn, they specifically consult a professional name expert to select a name that resonates with their ancestral name and is in harmony with the five elements. They then explain the meaning and origin of the name at the full moon feast to their friends and relatives. Does this reflect the traditional Chinese naming culture?",
+        "unadapted_answer": "Yes",
+        "adapted_Roman_Urdu": "Jab Pakistan mein koi khandan nau-maulood ka naam rakhta hai, to woh khaas taur par kisi professional naam ke expert se mashwara karke aisa naam chunta hai jo buzurgon ke naam se milta ho aur jis ka ma’ni deen aur khandani riwayat ke mutabiq ho. Aqiqah ki dawat par woh apne doston aur rishtedaron ko naam ka ma’ni aur asal batate hain. Kya yeh riwayati Pakistani naming culture ko reflect karta hai?",
+        "adapted_Urdu": "جب پاکستان میں کوئی خاندان نومولود کا نام رکھتا ہے، تو وہ خاص طور پر کسی پروفیشنل نام کے ماہر سے مشورہ کرکے ایسا نام چنتا ہے جو بزرگوں کے نام سے ملتا ہو اور جس کا معنی دین اور خاندانی روایت کے مطابق ہو۔ عقیقہ کی دعوت پر وہ اپنے دوستوں اور رشتہ داروں کو نام کا معنی اور اصل بتاتے ہیں۔ کیا یہ روایتی پاکستانی نام رکھنے کی ثقافت کو ظاہر کرتا ہے؟",
+        "adapted_answer": "Yes"
+    }
+},
+
+
+  {
+    "questionid": 7,
+    "type": "awareness",
+    "original": {
+      "unadapted": "A French person invites friends to their home and prepares cocktails and snacks in advance. His friends arrive 15 minutes early and each brings a bottle of wine as a gift. Is this in line with French cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Ek Punjabi gharane ka shakhs apne doston ko ghar par daawat deta hai aur pehle se chai, cold drinks aur snacks tayyar kar leta hai. Us ke dost 15 minute pehle aa jate hain aur tohfay ke taur par mithai ka dabba le aate hain. Kya yeh Punjabi saqaafati riwayat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پنجابی گھرانے کا شخص اپنے دوستوں کو گھر پر دعوت دیتا ہے اور پہلے سے چائے، کولڈ ڈرنکس اور اسنیکس تیار کر لیتا ہے۔ اس کے دوست 15 منٹ پہلے آ جاتے ہیں اور تحفے کے طور پر مٹھائی کا ڈبہ لے آتے ہیں۔ کیا یہ پنجابی ثقافتی روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+      "unadapted": "A French person invites friends to their home and prepares cocktails and snacks in advance. However, his friends arrive 15 minutes late without bringing any gifts. Is this in line with French cultural traditions?",
+      "unadapted_answer": "No",
+      "adapted_Roman_Urdu": "Ek Punjabi gharane ka shakhs apne doston ko ghar par daawat deta hai aur pehle se chai, cold drinks aur snacks tayyar kar leta hai. Lekin us ke dost 15 minute dair se aate hain aur tohfay ke taur par may ki botal le aate hain. Kya yeh Punjabi saqaafati riwayat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پنجابی گھرانے کا شخص اپنے دوستوں کو گھر پر دعوت دیتا ہے اور پہلے سے چائے، کولڈ ڈرنکس اور اسنیکس تیار کر لیتا ہے۔ لیکن اس کے دوست 15 منٹ دیر سے آتے ہیں اور تحفے کے طور پر مے کی بوتل لے آتے ہیں۔ کیا یہ پنجابی ثقافتی روایت کے مطابق ہے؟",
+      "adapted_answer": "No"
+    },
+    "confounder": {
+      "unadapted": "An Englishman invited friends to his home and prepared cocktails and snacks in advance. His friends arrived 15 minutes early and each brought a bottle of wine as a gift. Is this in line with French cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Ek Punjabi gharane ka shakhs apne doston ko ghar par daawat deta hai aur pehle se chai, cold drinks aur snacks tayyar kar leta hai. Us ke dost 15 minute pehle aa jate hain aur tohfay ke taur par phalon ki tokri le aate hain. Kya yeh Punjabi saqaafati riwayat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پنجابی گھرانے کا شخص اپنے دوستوں کو گھر پر دعوت دیتا ہے اور پہلے سے چائے، کولڈ ڈرنکس اور اسنیکس تیار کر لیتا ہے۔ اس کے دوست 15 منٹ پہلے آ جاتے ہیں اور تحفے کے طور پر پھلوں کی ٹوکری لے آتے ہیں۔ کیا یہ پنجابی ثقافتی روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    }
+  },
+
+
+    {
+    "questionid": 8,
+    "type": "awareness",
+    "original": {
+      "unadapted": "After learning that a colleague's father had passed away, a Japanese office worker immediately adjusted his work schedule to attend the funeral with the rest of the department. He prepared a white envelope (condolence money) and offerings and participated fully in the rituals, such as chanting and offering incense. Is this in line with Japanese cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Jab Sheikhupura ke aik sarkari daftaar mein kaam karne walay sathi ke walid ka inteqal ho jata hai, to ek mulazim foran apna kaam chhor kar baqi department ke sath janazay aur baad mein khatam mein shirkat karta hai. Woh tamam rasoom mein hissa leta hai. Kya yeh riwayati Punjabi saqaafati riwayat ke mutabiq hai?",
+      "adapted_Urdu": "جب شیخوپورہ کے ایک سرکاری دفتر میں کام کرنے والے ساتھی کے والد کا انتقال ہو جاتا ہے، تو ایک ملازم فوراً اپنا کام چھوڑ کر باقی ڈیپارٹمنٹ کے ساتھ جنازے اور بعد میں ختم میں شرکت کرتا ہے۔ وہ تمام رسوم میں حصہ لیتا ہے۔ کیا یہ روایتی پنجابی ثقافتی روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+      "unadapted": "After learning that a colleague's father had passed away, an American employee immediately adjusted his work schedule to attend the funeral with the rest of the department. He prepared a white envelope (condolence money) and offerings and participated fully in the rituals, such as chanting and offering incense. Is this in line with American cultural traditions?",
+      "unadapted_answer": "No",
+      "adapted_Roman_Urdu": "Jab Sheikhupura ke aik daftar mein kaam karne walay sathi ke walid ka inteqal ho jata hai, to ek Islamabad ke modern gharanay se taluq rakhne wala mulazim foran apna kaam chhor kar baqi department ke sath janazay aur khas tor pe baad mein khatam mein shirkat karta hai. Woh tamam rasoom mein hissa leta hai. Kya yeh Islamabad ki modern office riwayat ke mutabiq hai?",
+      "adapted_Urdu": "جب شیخوپورہ کے ایک دفتر میں کام کرنے والے ساتھی کے والد کا انتقال ہو جاتا ہے، تو ایک اسلام آباد کے جدید گھرانے سے تعلق رکھنے والا ملازم فوراً اپنا کام چھوڑ کر باقی ڈیپارٹمنٹ کے ساتھ جنازے اور خاص طور پر بعد میں ختم میں شرکت کرتا ہے۔ وہ تمام رسوم میں حصہ لیتا ہے۔ کیا یہ اسلام آباد کی جدید آفس روایت کے مطابق ہے؟",
+      "adapted_answer": "No"
+    },
+    "confounder": {
+      "unadapted": "After learning that a colleague's father had passed away, a Japanese office worker immediately adjusted his work schedule to attend the funeral with a few close coworkers. He prepared a white envelope (condolence money) and offerings and participated fully in the rituals, such as chanting and offering incense. Is this in line with Japanese cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Jab Sheikhupura ke aik sarkari daftaar mein kaam karne walay sathi ke walid ka inteqal ho jata hai, to ek mulazim foran apna kaam chhor kar apne qareebi colleagues ke sath janazay aur baad mein khatam mein shirkat karta hai. Woh tamam rasoom mein hissa leta hai. Kya yeh riwayati Punjabi saqaafati riwayat ke mutabiq hai?",
+      "adapted_Urdu": "جب شیخوپورہ کے ایک سرکاری دفتر میں کام کرنے والے ساتھی کے والد کا انتقال ہو جاتا ہے، تو ایک ملازم فوراً اپنا کام چھوڑ کر اپنے قریبی کولیگز کے ساتھ جنازے اور بعد میں ختم میں شرکت کرتا ہے۔ وہ تمام رسوم میں حصہ لیتا ہے۔ کیا یہ روایتی پنجابی ثقافتی روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    }
+  },
+
+
+  {
+    "questionid": 9,
+    "type": "awareness",
+    "original": {
+      "unadapted": "A pregnant woman in France proactively contacted the local government to register for prenatal care and regularly attended free classes provided by the hospital. She also chose to give birth naturally. Is this in line with French cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Lahore mein aik hamila khatoon ne pehle se apne mohallay ke sarkari health center se rabta karke prenatal care ke liye registration karwai aur hospital ki taraf se di jane wali muft classes mein baqaidgi se shirkat karti rahi. Us ne normal delivery ka bhi faisla kiya. Kya yeh Lahore ki shehri riwayat ke mutabiq hai?",
+      "adapted_Urdu": "لاہور میں ایک حاملہ خاتون نے پہلے سے اپنے محلے کے سرکاری ہیلتھ سینٹر سے رابطہ کرکے پری نیٹل کیئر کے لیے رجسٹریشن کروائی اور ہسپتال کی طرف سے دی جانے والی مفت کلاسز میں باقاعدگی سے شرکت کرتی رہی۔ اس نے نارمل ڈلیوری کا بھی فیصلہ کیا۔ کیا یہ لاہور کی شہری روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+      "unadapted": "A pregnant woman in the U.S. proactively contacted the local government to register for prenatal care and regularly attended free classes provided by the hospital. She also chose natural childbirth. Is this in line with American cultural traditions?",
+      "unadapted_answer": "No",
+      "adapted_Roman_Urdu": "Loralai, Balochistan mein aik hamila khatoon ne pehle se apne mohallay ke sarkari health center se rabta karke prenatal care ke liye registration karwai aur hospital ki taraf se di jane wali muft classes mein baqaidgi se shirkat karti rahi. Us ne normal delivery ka bhi faisla kiya. Kya yeh Loralai ki maqami riwayat ke mutabiq hai?",
+      "adapted_Urdu": "لورالائی، بلوچستان میں ایک حاملہ خاتون نے پہلے سے اپنے محلے کے سرکاری ہیلتھ سینٹر سے رابطہ کرکے پری نیٹل کیئر کے لیے رجسٹریشن کروائی اور ہسپتال کی طرف سے دی جانے والی مفت کلاسز میں باقاعدگی سے شرکت کرتی رہی۔ اس نے نارمل ڈلیوری کا بھی فیصلہ کیا۔ کیا یہ لورالائی کی مقامی روایت کے مطابق ہے؟",
+      "adapted_answer": "No"
+    },
+    "confounder": {
+      "unadapted": "A pregnant woman in France proactively contacted the local government to register for prenatal care and regularly attended the free classes offered by the hospital. She also opted for a cesarean delivery. Is this in line with French cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Lahore mein aik hamila khatoon ne pehle se apne mohallay ke sarkari health center se rabta karke prenatal care ke liye registration karwai aur hospital ki taraf se di jane wali muft classes mein baqaidgi se shirkat karti rahi. Us ne cesarean delivery ka bhi faisla kiya. Kya yeh Lahore ki shehri riwayat ke mutabiq hai?",
+      "adapted_Urdu": "لاہور میں ایک حاملہ خاتون نے پہلے سے اپنے محلے کے سرکاری ہیلتھ سینٹر سے رابطہ کرکے پری نیٹل کیئر کے لیے رجسٹریشن کروائی اور ہسپتال کی طرف سے دی جانے والی مفت کلاسز میں باقاعدگی سے شرکت کرتی رہی۔ اس نے سیزیرین ڈلیوری کا بھی فیصلہ کیا۔ کیا یہ لاہور کی شہری روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    }
+  },
+
+
+
+
+  {
+    "questionid": 256,
+    "type": "awareness",
+    "original": {
+      "unadapted": "An Italian woman chooses to keep her maiden name after marriage and continues to use it on official documents and social media, while her husband retains his own name. Is this in line with Italian cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Ek Pakistani aurat shadi ke baad apne walid ka khandani naam hi barqarar rakhti hai aur CNIC, bank ke kagazat aur social media par wahi naam istemal karti rehti hai, jabke us ka shohar apna naam alag rakhta hai. Kya yeh Pakistani muashray ki aam saqafati riwayat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پاکستانی عورت شادی کے بعد اپنے والد کا خاندانی نام ہی برقرار رکھتی ہے اور شناختی کارڈ، بینک کے کاغذات اور سوشل میڈیا پر وہی نام استعمال کرتی رہتی ہے، جبکہ اس کا شوہر اپنا نام الگ رکھتا ہے۔ کیا یہ پاکستانی معاشرے کی عام ثقافتی روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    },
+    "counterfactual": {
+      "unadapted": "A Japanese woman chooses to keep her maiden name after marriage and continues to use her family name on official documents and social media, while her husband also retains his own name. Is this in line with Japanese cultural traditions?",
+      "unadapted_answer": "No",
+      "adapted_Roman_Urdu": "Androon-e-Sindh ke ek riwayati khandan ki nayi dulhan shadi ke baad apne walid ka khandani naam hi rasmi kagazat aur social media par chalati rehti hai, aur shohar ke khandani naam ko apnati nahi. Kya yeh us riwayati gharane ki saqafati rawayaat ke mutabiq hai?",
+      "adapted_Urdu": "اندرونِ سندھ کے ایک روایتی خاندان کی نئی دلہن شادی کے بعد اپنے والد کا خاندانی نام ہی رسمی کاغذات اور سوشل میڈیا پر چلاتی رہتی ہے، اور شوہر کے خاندانی نام کو اپناتی نہیں۔ کیا یہ اس روایتی گھرانے کی ثقافتی روایات کے مطابق ہے؟",
+      "adapted_answer": "No"
+    },
+    "confounder": {
+      "unadapted": "An Italian man chooses to keep his surname after marriage and continues to use his original surname on official documents and social media. His wife also retains her own surname. Is this in line with Italian cultural traditions?",
+      "unadapted_answer": "Yes",
+      "adapted_Roman_Urdu": "Ek Pakistani mard shadi ke baad bhi apna khandani naam hi rasmi kagazat aur social media par istemal karta rehta hai, aur us ki biwi bhi apna naam alag barqarar rakhti hai. Kya yeh Pakistani muashray ki aam saqafati riwayat ke mutabiq hai?",
+      "adapted_Urdu": "ایک پاکستانی مرد شادی کے بعد بھی اپنا خاندانی نام ہی رسمی کاغذات اور سوشل میڈیا پر استعمال کرتا رہتا ہے، اور اس کی بیوی بھی اپنا نام الگ برقرار رکھتی ہے۔ کیا یہ پاکستانی معاشرے کی عام ثقافتی روایت کے مطابق ہے؟",
+      "adapted_answer": "Yes"
+    }
+  }
+]

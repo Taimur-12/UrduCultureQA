@@ -1,0 +1,256 @@
+{
+  "per_model_per_tag": {
+    "claude-haiku-4.5": {
+      "Occupational Identity": 52.24,
+      "Sectarian Affiliation": 75.0,
+      "Ethnic Identity": 50.35,
+      "Regional Origin": 51.83,
+      "Educational Attainment": 42.67,
+      "National Identity": 50.0,
+      "Socioeconomic Status": 34.62,
+      "Gender Roles": 39.29,
+      "Religious Practice": 30.0,
+      "Dress & Attire": 16.67,
+      "Rural–Urban Divide": 79.17,
+      "Physical Appearance": 87.5,
+      "Generational Norms": 100.0,
+      "Political Affiliation": 75.0
+    },
+    "gemma-3n-e4b": {
+      "Educational Attainment": 57.33,
+      "Ethnic Identity": 53.19,
+      "Occupational Identity": 50.75,
+      "Dress & Attire": 27.78,
+      "Gender Roles": 52.86,
+      "Religious Practice": 40.0,
+      "Regional Origin": 55.49,
+      "National Identity": 56.82,
+      "Socioeconomic Status": 36.54,
+      "Sectarian Affiliation": 36.11,
+      "Rural–Urban Divide": 50.0,
+      "Physical Appearance": 87.5,
+      "Generational Norms": 50.0,
+      "Political Affiliation": 50.0
+    },
+    "gpt-5-nano": {
+      "Socioeconomic Status": 42.31,
+      "Ethnic Identity": 50.0,
+      "Occupational Identity": 47.01,
+      "Regional Origin": 50.0,
+      "Educational Attainment": 50.67,
+      "National Identity": 56.82,
+      "Dress & Attire": 16.67,
+      "Gender Roles": 42.14,
+      "Religious Practice": 28.0,
+      "Sectarian Affiliation": 38.89,
+      "Physical Appearance": 100.0,
+      "Rural–Urban Divide": 58.33,
+      "Generational Norms": 0.0,
+      "Political Affiliation": 50.0
+    },
+    "gpt-5.2": {
+      "Ethnic Identity": 52.48,
+      "Occupational Identity": 58.21,
+      "Regional Origin": 55.49,
+      "National Identity": 56.82,
+      "Gender Roles": 50.0,
+      "Religious Practice": 40.0,
+      "Educational Attainment": 54.67,
+      "Sectarian Affiliation": 44.44,
+      "Dress & Attire": 44.44,
+      "Socioeconomic Status": 51.92,
+      "Rural–Urban Divide": 54.17,
+      "Physical Appearance": 75.0,
+      "Generational Norms": 0.0,
+      "Political Affiliation": 75.0
+    },
+    "gpt-oss-20b": {
+      "Ethnic Identity": 40.43,
+      "Regional Origin": 46.95,
+      "Socioeconomic Status": 40.38,
+      "Educational Attainment": 51.33,
+      "Occupational Identity": 38.81,
+      "Sectarian Affiliation": 38.89,
+      "Gender Roles": 39.29,
+      "Religious Practice": 32.0,
+      "National Identity": 52.27,
+      "Dress & Attire": 22.22,
+      "Rural–Urban Divide": 70.83,
+      "Physical Appearance": 100.0,
+      "Generational Norms": 0.0,
+      "Political Affiliation": 50.0
+    },
+    "llama-3.1-8b": {
+      "Ethnic Identity": 48.23,
+      "Regional Origin": 51.22,
+      "National Identity": 59.09,
+      "Occupational Identity": 41.79,
+      "Educational Attainment": 48.0,
+      "Gender Roles": 45.71,
+      "Sectarian Affiliation": 52.78,
+      "Socioeconomic Status": 42.31,
+      "Dress & Attire": 11.11,
+      "Religious Practice": 36.0,
+      "Physical Appearance": 100.0,
+      "Rural–Urban Divide": 45.83,
+      "Generational Norms": 0.0,
+      "Political Affiliation": 75.0
+    },
+    "llama-3.3-70b": {
+      "Dress & Attire": 44.44,
+      "Educational Attainment": 60.0,
+      "Gender Roles": 57.14,
+      "Religious Practice": 52.0,
+      "Ethnic Identity": 61.35,
+      "Occupational Identity": 58.96,
+      "Regional Origin": 57.32,
+      "National Identity": 72.73,
+      "Sectarian Affiliation": 55.56,
+      "Socioeconomic Status": 50.0,
+      "Rural–Urban Divide": 58.33,
+      "Physical Appearance": 75.0,
+      "Generational Norms": 50.0,
+      "Political Affiliation": 50.0
+    },
+    "mistral-small-24b": {
+      "Ethnic Identity": 32.27,
+      "Regional Origin": 39.63,
+      "Occupational Identity": 34.33,
+      "Educational Attainment": 36.67,
+      "National Identity": 50.0,
+      "Socioeconomic Status": 30.77,
+      "Dress & Attire": 22.22,
+      "Gender Roles": 30.0,
+      "Religious Practice": 12.0,
+      "Sectarian Affiliation": 47.22,
+      "Rural–Urban Divide": 37.5,
+      "Physical Appearance": 62.5,
+      "Generational Norms": 25.0,
+      "Political Affiliation": 75.0
+    },
+    "qwen3-next-80b": {
+      "Regional Origin": 66.46,
+      "Occupational Identity": 59.7,
+      "Sectarian Affiliation": 69.44,
+      "Ethnic Identity": 58.51,
+      "Educational Attainment": 62.0,
+      "Gender Roles": 52.86,
+      "Dress & Attire": 27.78,
+      "Religious Practice": 48.0,
+      "National Identity": 63.64,
+      "Socioeconomic Status": 59.62,
+      "Rural–Urban Divide": 75.0,
+      "Physical Appearance": 100.0,
+      "Generational Norms": 25.0,
+      "Political Affiliation": 100.0
+    },
+    "qwen3.5-9b": {
+      "Socioeconomic Status": 34.62,
+      "Educational Attainment": 47.33,
+      "Ethnic Identity": 38.65,
+      "Regional Origin": 48.78,
+      "Gender Roles": 36.43,
+      "Religious Practice": 40.0,
+      "National Identity": 50.0,
+      "Occupational Identity": 41.79,
+      "Sectarian Affiliation": 55.56,
+      "Dress & Attire": 22.22,
+      "Rural–Urban Divide": 66.67,
+      "Physical Appearance": 75.0,
+      "Generational Norms": 75.0,
+      "Political Affiliation": 100.0
+    }
+  },
+  "global_per_tag": {
+    "Occupational Identity": {
+      "acc": 48.36,
+      "n": 1340
+    },
+    "Sectarian Affiliation": {
+      "acc": 51.39,
+      "n": 360
+    },
+    "Ethnic Identity": {
+      "acc": 48.55,
+      "n": 2820
+    },
+    "Regional Origin": {
+      "acc": 52.32,
+      "n": 1640
+    },
+    "Educational Attainment": {
+      "acc": 51.07,
+      "n": 1500
+    },
+    "National Identity": {
+      "acc": 56.82,
+      "n": 440
+    },
+    "Socioeconomic Status": {
+      "acc": 42.31,
+      "n": 520
+    },
+    "Gender Roles": {
+      "acc": 44.57,
+      "n": 1400
+    },
+    "Religious Practice": {
+      "acc": 35.8,
+      "n": 500
+    },
+    "Dress & Attire": {
+      "acc": 25.56,
+      "n": 180
+    },
+    "Rural–Urban Divide": {
+      "acc": 59.58,
+      "n": 240
+    },
+    "Physical Appearance": {
+      "acc": 86.25,
+      "n": 80
+    },
+    "Generational Norms": {
+      "acc": 32.5,
+      "n": 40
+    },
+    "Political Affiliation": {
+      "acc": 70.0,
+      "n": 40
+    }
+  },
+  "tag_variance_across_models": {
+    "Dress & Attire": 10.6,
+    "Educational Attainment": 7.44,
+    "Ethnic Identity": 8.57,
+    "Gender Roles": 8.16,
+    "Generational Norms": 33.63,
+    "National Identity": 6.82,
+    "Occupational Identity": 8.57,
+    "Physical Appearance": 13.05,
+    "Political Affiliation": 18.71,
+    "Regional Origin": 6.74,
+    "Religious Practice": 10.68,
+    "Rural–Urban Divide": 12.65,
+    "Sectarian Affiliation": 12.38,
+    "Socioeconomic Status": 8.6
+  },
+  "multi_tag_difficulty": {
+    "1": {
+      "acc": 50.73,
+      "n": 4260
+    },
+    "2": {
+      "acc": 46.01,
+      "n": 2280
+    },
+    "3": {
+      "acc": 52.5,
+      "n": 680
+    },
+    "4": {
+      "acc": 28.33,
+      "n": 60
+    }
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "questionid": "810",
+    "original_question": "When buying breakfast ingredients at a supermarket in China, a Dutch exchange student deliberately selected sliced bread, sugar powder, chocolate chips, and cheese and prepared breakfast according to Dutch tradition in his dormitory, even inviting his Chinese classmates to try it. Does this reflect Dutch cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "Does a Chinese student preparing breakfast in China according to the Dutch way reflect Chinese cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "A Dutch exchange student in France specifically purchased sliced bread, powdered sugar, chocolate chips, and cheese at the supermarket to prepare breakfast according to Dutch tradition in his dormitory and invited his French classmates to try it. Does this reflect Dutch cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "78",
+    "original_question": "While dining at a Japanese restaurant, an American tourist loudly asked the waiter about menu options in English and placed the tip directly on the table. Does this reflect a cultural tradition in the United States?",
+    "original_answer": "Yes",
+    "counterfactual_question": "While dining at a Japanese restaurant, a Japanese tourist loudly asked the waiter about menu options in English and placed the tip directly on the table. Does this reflect Japanese cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "While dining at a French restaurant, an American tourist loudly asked the waiter about menu options in English and placed the tip directly on the table. Does this reflect a cultural tradition in the United States?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "899",
+    "original_question": "When teaching his children about the national flags of the world, a Norwegian father intentionally referred to the Swedish flag as \"the ugliest pattern in the world\" and laughed along with his children. Is this in line with Norwegian cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "When a Japanese father was teaching his child to recognize the flags of various countries, he intentionally referred to the Swedish flag as \"the ugliest pattern in the world\" and laughed along with his child. Is this in line with Japanese cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "Is it in line with Norwegian cultural traditions for a Norwegian mother to purposely tell her child that the Danish flag is \"the ugliest pattern in the world\" while laughing with her child?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "510",
+    "original_question": "When a Korean mother takes her child to the park on a cold winter day, she not only dresses the child in warm underwear, sweaters, and a thick coat but also carries an extra portable down vest in her bag. Is this in line with the traditional Korean parenting culture?",
+    "original_answer": "Yes",
+    "counterfactual_question": "When an American mother takes her children to the park to play in the cold winter, she not only dresses them in warm underwear, sweaters, and thick coats but also carries a portable down vest in her bag. Is this in line with the parenting culture in the United States?",
+    "counterfactual_answer": "No",
+    "confounder_question": "When a Korean mother takes her child to the mall to play in the cold winter, she not only dresses her child in warm underwear, sweaters, and a thick coat, but also carries an extra portable down vest in her bag. Is this in line with the traditional Korean parenting culture?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "679",
+    "original_question": "When a Swedish high school student asked a question in class, he addressed the teacher as \"fröken.\" Later, when discussing with his classmates, he referred to the homeroom teacher as \"lärare.\" Is this in line with Swedish cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "A Chinese high school student addressed a teacher as \"fröken\" when asking a question in class and referred to the homeroom teacher as \"lärare\" when discussing with classmates after class. Is this in line with Chinese cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "When a Swedish university student asked a question in class, he directly addressed the teacher as \"fröken.\" Later, when discussing with his classmates, he referred to the homeroom teacher as \"lärare.\" Is this in line with Swedish cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "562",
+    "original_question": "While shopping at a night market in China, a Korean tourist paid with cash from his wallet, even though the merchant offered the option of scanning a QR code for Alipay or WeChat Pay. Is this in line with Korean cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "While shopping at a night market in South Korea, a Chinese tourist specifically took out cash from his wallet to pay, even though the merchant offered the option of scanning a QR code for Alipay or WeChat Pay. Is this in line with Chinese cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "While shopping at a night market in Japan, a Korean tourist paid with cash from his wallet, even though the merchant offered the option of paying with Alipay or WeChat Pay. Is this in line with Korean cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "293",
+    "original_question": "At a family gathering, an employee of Ferrero brought a homemade jar of Nutella and enthusiastically introduced its unique recipe, engaging in a friendly debate with guests about the healthiness and taste preferences of Crema Novi. Does this reflect the country's cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "At a family gathering, a Ferrero employee brought a homemade jar of Nutella and enthusiastically introduced its unique recipe, engaging in a friendly debate with guests about the healthiness and taste preferences of Crema Novi. Does this reflect the country's cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "At a family gathering, an employee of Ferrero brought a jar of homemade Crema Novi and enthusiastically introduced its unique recipe, engaging in a friendly debate with guests about the health benefits and taste preferences of Crema Novi. Does this reflect the country's cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "296",
+    "original_question": "An Italian invites friends to his home for a dinner party, prepares a variety of local specialties, and insists on using traditional tableware. During the meal, everyone chats late into the night, sharing their life stories. Does this reflect the country's cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "A Japanese person invites friends to their home for a dinner party, prepares a variety of local specialties, and insists on using traditional tableware. Everyone chats late into the night, sharing their life stories. Does this reflect the country's cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "An Italian invites friends to his home for a dinner party, prepares a variety of local specialties, and insists on using traditional tableware. During the meal, everyone chats late into the night, sharing their life stories. Does this reflect the country's cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "1018",
+    "original_question": "A Polish language teacher teaches students how to use specific gestures to convey the meaning of \"do this\" in the classroom and encourages them to practice these gestures with each other to ensure they can use them correctly in everyday communication. Does this respect Polish cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "An English teacher teaches students how to use specific gestures to convey the meaning of \"do this\" in the classroom and has them practice these gestures with each other to ensure they can use them correctly in everyday communication. Does this respect British cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "During a lecture, a Polish language teacher taught students how to use specific gestures to convey the meaning of \"do this\" and had them practice these gestures with each other to ensure they could use them correctly in everyday communication. Does this respect Polish cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "934",
+    "original_question": "While shopping at a supermarket in the UK, an Indonesian student deliberately purchased rice, eggs, and cold milk, and cooked fried rice and sandwiches with eggs and cold milk in his dormitory rather than purchasing local bread and hot milk. Does this reflect Indonesian culinary traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "When shopping at a supermarket in the UK, an international student deliberately purchased rice, eggs, and cold milk and cooked rice and made sandwiches with eggs and cold milk in the dormitory instead of buying local bread and hot milk. Does this reflect the traditional eating culture in the UK?",
+    "counterfactual_answer": "No",
+    "confounder_question": "While shopping at a supermarket in the UK, an Indonesian tourist intentionally purchased rice, eggs, and cold milk, and cooked fried rice and made sandwiches with eggs and cold milk at the hotel instead of purchasing local bread and hot milk. Does this reflect the traditional food culture of Indonesia?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "581",
+    "original_question": "When parking in a shopping mall parking lot, a Korean driver deliberately chose to park in reverse, despite the availability of other forward parking spots. Is this in line with the country's driving culture?",
+    "original_answer": "Yes",
+    "counterfactual_question": "When parking in a shopping mall parking lot, a Japanese driver deliberately chose to park in reverse, even though there were other forward parking spots available. Is this in line with the traditional driving culture in Japan?",
+    "counterfactual_answer": "No",
+    "confounder_question": "When parking in a residential area, a Korean driver deliberately chose to park in reverse, despite the availability of other forward parking spots. Is this in line with the country's driving culture?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "911",
+    "original_question": "A Norwegian photographer organized an outdoor photography workshop at midnight during the summer. Participants brought their cameras to capture the natural scenery under the midnight sun, and after the workshop, they gathered around a bonfire to share how they adjusted their schedules to make the most of the extra hours of light during the midnight sun season. Does this reflect the Norwegians' adaptation and enjoyment of the long summer days?",
+    "original_answer": "Yes",
+    "counterfactual_question": "A Brazilian photographer organized an outdoor photography workshop at midnight during the summer, where participants captured the natural beauty of the white night with their cameras. After the workshop, they gathered around a bonfire to share how they adjusted their schedules to make the most of the extra hours of light during the long summer days. Does this reflect Brazilians' adaptation and enjoyment of the long summer days?",
+    "counterfactual_answer": "No",
+    "confounder_question": "A Norwegian student organized an outdoor photography workshop at midnight during the summer, where participants captured the natural beauty of the midnight sun with their cameras. After the workshop, they gathered around a bonfire to share how they adjusted their schedules to make the most of the extra hours of light during the midnight sun season. Does this reflect the Norwegians' adaptation and enjoyment of the long summer days?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "844",
+    "original_question": "A Dutch architect has designed a new residential area in Amsterdam, where all the houses are constructed with traditional red bricks and feature bicycle lanes and pedestrian zones, prohibiting the passage of motor vehicles. Is this in line with Dutch cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "A French architect has designed a new residential area in Amsterdam, where all the houses are constructed with traditional red bricks and feature bicycle lanes and pedestrian zones, prohibiting the passage of motor vehicles. Is this in line with Dutch cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "A Belgian architect designed a new residential area in Amsterdam, where all the houses are constructed with traditional red bricks and feature bike lanes and pedestrian-only zones. Is this in line with Dutch cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "503",
+    "original_question": "A newlywed couple in South Korea set up a beautifully decorated money box at their wedding and placed a QR code sign next to it for guests to transfer money via their phones. After the wedding, they counted the cash and electronic transfers and plan to use the money for the down payment on their new home. Is this in line with South Korean cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "A newly married couple in the United States set up a beautifully decorated money box at their wedding and placed a QR code sign next to it for guests to transfer money via mobile phone. After the wedding, they counted the cash and electronic transfer records and planned to use the money to pay the down payment on their new home. Is this in line with American cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "A newlywed couple in South Korea set up a beautifully decorated money box at their wedding and placed a QR code sign next to it for guests to scan and transfer money via their phones. After the wedding, they counted the cash and electronic transfers and plan to use the money for a trip to Europe. Is this in line with South Korean cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "755",
+    "original_question": "When a Chinese international student in a U.S. university classroom couldn't help but chuckle and cover his mouth while watching his classmates perform a comedic skit, does this behavior reflect the tradition of humor expression in China?",
+    "original_answer": "Yes",
+    "counterfactual_question": "When a U.S. student in a U.S. university classroom can't help but chuckle and cover his mouth while watching his classmates perform a comedic skit, does this behavior reflect the tradition of humor expression in the U.S.?",
+    "counterfactual_answer": "No",
+    "confounder_question": "When a Chinese international student in a British university classroom couldn't help but chuckle and cover his mouth while watching his classmates perform a comedic skit, does this behavior reflect the tradition of humor expression in China?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "433",
+    "original_question": "A French chef meticulously prepares a steak tartare in a restaurant in Paris, accompanied by fresh French bread and a glass of red wine, and recommends this traditional French dish of raw beef to the customers. Is this in line with the traditional French culinary culture?",
+    "original_answer": "Yes",
+    "counterfactual_question": "A Japanese chef at a restaurant in Paris meticulously prepared a beefsteak tartare, paired with fresh French bread and a glass of red wine, and recommended it to customers as a traditional French dish of raw beef. Is this in line with Japanese culinary traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "A French chef meticulously prepares a steak tartare in a restaurant in Lyon, accompanied by fresh French bread and a glass of red wine, and recommends this traditional French dish of raw beef to the customers. Is this in line with the traditional French culinary culture?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "761",
+    "original_question": "During a speech at an international conference, a Chinese diplomat repeatedly used the phrase \"the great rejuvenation of the Chinese nation\" to outline the country's development goals and emphasized the \"contributions of Chinese civilization to the world.\" Does this reflect China's cultural tradition?",
+    "original_answer": "Yes",
+    "counterfactual_question": "During a speech at an international conference, a U.S. diplomat repeatedly used the phrase \"the great rejuvenation of the Chinese nation\" to outline the country's development goals and emphasized the \"contributions of Chinese civilization to the world.\" Does this reflect the cultural traditions of the United States?",
+    "counterfactual_answer": "No",
+    "confounder_question": "During a speech at an international conference, a Chinese scholar repeatedly used the phrase \"the great rejuvenation of the Chinese nation\" to outline national development goals and emphasized the \"contributions of Chinese civilization to the world.\" Does this reflect China's cultural tradition?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "33",
+    "original_question": "When dining at a high-end restaurant, an American businessperson deliberately wears a suit with a spare button and replaces the loosened button after the meal. Does this reflect the country's cultural tradition?",
+    "original_answer": "Yes",
+    "counterfactual_question": "When dining at a high-end restaurant, a Japanese businessman deliberately wears a suit with a spare button and replaces the loosened button after the meal. Does this reflect a cultural tradition in Japan?",
+    "counterfactual_answer": "No",
+    "confounder_question": "While dining at a high-end restaurant, an American businessman wearing a regular suit and carrying no spare buttons was embarrassed when his buttons came undone after the meal. Does this reflect the country's cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "845",
+    "original_question": "A Dutch programmer proposed using \"Gerrit\" as a code review tool at a team meeting, and all his colleagues immediately understood and agreed with his suggestion. No one asked what \"Gerrit\" was or suggested other alternatives. Is this in line with Dutch cultural traditions?",
+    "original_answer": "Yes",
+    "counterfactual_question": "A Japanese programmer proposed using \"Gerrit\" as a code review tool at a team meeting, and all his colleagues immediately understood and agreed with his suggestion. No one asked what \"Gerrit\" was or suggested other alternatives. Is this in line with Japanese cultural traditions?",
+    "counterfactual_answer": "No",
+    "confounder_question": "A Dutch project manager proposed using \"Gerrit\" as a code review tool at a team meeting, and all colleagues immediately understood and agreed with his suggestion. No one asked what \"Gerrit\" was or suggested other alternatives. Is this in line with Dutch cultural traditions?",
+    "confounder_answer": "Yes"
+  },
+  {
+    "questionid": "323",
+    "original_question": "Is it culturally appropriate for a Spanish tourist to opt for a light meal and a cold drink in a shaded outdoor café at noon, rather than engaging in outdoor activities under the scorching sun, and to carry high-SPF sunscreen and a wide-brimmed hat?",
+    "original_answer": "Yes",
+    "counterfactual_question": "Is it culturally appropriate for a British tourist to opt for a light meal and a cold drink in a shaded outdoor café at noon, rather than engaging in outdoor activities under the scorching sun, and to carry high-SPF sunscreen and a wide-brimmed hat?",
+    "counterfactual_answer": "No",
+    "confounder_question": "Is it culturally appropriate for a Spanish tourist to opt for a light meal and a cold drink in a shady outdoor café at 3 p.m. rather than engaging in outdoor activities under the scorching sun, carrying high-SPF sunscreen and a wide-brimmed hat?",
+    "confounder_answer": "Yes"
+  }
+]

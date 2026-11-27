@@ -1,0 +1,6 @@
+hidden_shot,cultural_score,logic_score,language_score,total_score
+0shot,1.65,1.725,1.525,4.9
+3shot,1.875,1.9,1.875,5.65
+5shot,1.575,1.55,1.5,4.625
+7shot,1.8,1.8,1.375,4.975
+10shot,1.725,1.7,1.625,5.05

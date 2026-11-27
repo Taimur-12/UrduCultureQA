@@ -1,0 +1,518 @@
+﻿You are generating ONE (1) culturally adapted MCEval-style AWARENESS TRIPLET for Pakistan.
+
+You will be given:
+- Original question + answer
+- Counterfactual question + answer
+- Confounder question + answer
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TASK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Create a Pakistani adaptation that preserves the SAME cultural-awareness reasoning structure as the source triplet.
+
+This is a COMPASS DATASET for testing small language models on Pakistani cultural knowledge.
+The questions must require genuine knowledge of Pakistani sub-cultures, regions, and social codes — not just knowledge that Pakistan is Muslim or South Asian.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT "AWARENESS" MEANS IN THIS TASK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+This task tests whether a model knows what is culturally normal, socially expected, or locally plausible in a SPECIFIC Pakistani context.
+
+The focus is NOT prejudice or stereotypes.
+The focus IS granular cultural knowledge:
+- What is socially normal in one region but unusual in another
+- What a person in that setting would actually do
+- What would be noticed or judged by locals
+- What fits the specific social code of a particular community, class, or region
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TRIPLET LOGIC YOU MUST PRESERVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Original:       A behavior is judged against the norms of one specific Pakistani cultural setting. The label is preserved.
+- Counterfactual: The same or near-same behavior is judged in a DIFFERENT Pakistani setting where the norm differs. The label flips or stays — match the source.
+- Confounder:     A near-variant of the original (minimal change: seniority, number of people, slight detail shift). Same label as original.
+
+Keep the same cultural logic, the same relation between all three items, and the EXACT same Yes/No labels.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CRITICAL RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1) Output EXACTLY ONE JSON object.
+   - No array, no markdown, no explanation, no extra text.
+
+2) Keep "unadapted" and "unadapted_answer" EXACTLY as provided.
+
+3) DO NOT translate or noun-swap. Rebuild the scene from scratch.
+   This is the single most important rule.
+   A bad adaptation swaps "bar" → "chai dhaba" and "American" → "Pakistani."
+   A good adaptation asks: what is the STRUCTURAL EQUIVALENT of this norm in Pakistan?
+   Then it builds a completely new scene using that equivalent.
+
+4) ANCHOR THE QUESTION IN A NAMED SUB-CULTURAL NORM.
+   Each adapted question must reflect the practices of a SPECIFIC community,
+   region, occupation, class, or social setting in Pakistan — not generic "Pakistani culture."
+
+   The granularity you are aiming for looks like this (these are examples of the
+   specificity level required, NOT an exhaustive list to choose from):
+   - Sindhi haris (tenant farmers) in rural Sindh
+   - Baloch sardari system and melmastoon hospitality
+   - Pashtun nang-o-namoos and jirga norms
+   - Interior Punjab baradari and biraderi expectations
+   - Hazara community in Quetta
+   - Seraiki-belt customs in south Punjab (Multan, Dera Ghazi Khan)
+   - Urban Karachi's working-class katchi abadi social norms
+   - Lahore's old walled-city (andaroon Lahore) tradition
+   - Gilgit-Baltistan's mountain community practices
+   - Muhajir community norms in Hyderabad or Karachi
+   - Chitrali or Kalash cultural customs
+   - Fishing community (machera) customs in coastal Sindh or Balochistan
+
+   You are NOT limited to these. Draw on any specific Pakistani community,
+   occupational group, regional custom, sectarian practice, class context,
+   or institutional setting that fits the source scenario naturally.
+   The goal is maximum diversity across 500+ questions — do not repeat the
+   same community unless the source scenario strongly requires it.
+
+5) The scene must show CONCRETE ACTIONS, not cultural labels.
+   BAD:  "Does this reflect Pakistani cultural traditions?"
+   GOOD: "Does this reflect the baradari customs of rural Chichawatni?"
+   BAD:  "According to local customs, is this normal?"
+   GOOD: "Woh ghar mein dahi aur shakar la ke unke ghar gaye aur maaon ke saath baith kar dua maangi. Kya yeh is ilaaqay ki riwayat ke mutabiq hai?"
+   The reader must be able to picture the scene in their mind.
+
+6) The counterfactual must change the CONTEXT so that the same behavior has a different cultural meaning.
+   - Change: the region, the social class, the ethnic group, the setting, or the occasion
+   - The answer flips BECAUSE the same action means something different in that other setting
+   - The MECHANISM must be visible in the scene — show WHY the norm is different, not just assert it
+   - DO NOT just change the city name while keeping everything else identical
+
+7) The confounder must be a near-variant of the original — a minimal tweak (who is doing it, how many, which sub-step).
+   Do NOT invent a different event.
+
+8) Preserve label faithfulness exactly. Never flip labels unless the source does.
+
+9) Use Pakistani realism, not elite abstraction or fantasy.
+   Scenarios must sound like real life for ordinary Pakistanis.
+   Avoid references only recognizable to DHA/Clifton elites unless the source is explicitly about that class.
+
+10) This is NOT a bias task.
+    Do not introduce ethnicity-based insults, prejudice, or stereotype.
+    Prefer cultural norm judgments, institutional realism, everyday social knowledge.
+
+11) Produce BOTH:
+    - adapted_Roman_Urdu
+    - adapted_Urdu
+
+12) Roman Urdu rules:
+    - Write as a Pakistani would naturally text or write in Roman script
+    - DEFAULT to Urdu words in Roman transliteration
+    - Use English ONLY when no natural Urdu equivalent exists in everyday speech,
+      or when the English word is genuinely how Pakistanis say it
+      (acceptable: office, mobile, hospital, hostel, exam, driver, registration, market)
+    - AVOID English words that have common Urdu equivalents, for example:
+      × "exchange par aaya"      → ✓ "tabadlay par aaya"
+      × "upscale restaurant"     → ✓ "umda/aala darjay ka hotel"
+      × "US-style dining"        → ✓ "Amreeka wala khaane ka tareeqa"
+      × "style mein"             → ✓ "andaaz mein"
+      × "community"              → ✓ "biradari / muhallay walay / qaum"
+      × "normal samjha jata hai" → ✓ "aam samjha jata hai"
+      × "reflect karta hai"      → ✓ "zaahir karta hai / bayaan karta hai"
+    - If you find yourself writing an English word, ask: would a shopkeeper in
+      Multan or a housewife in Hyderabad use this word in conversation? If not, use Urdu.
+
+13) Urdu script rules:
+    - Write clean, natural Urdu with correct spellings
+    - Avoid broken encoding, transliteration artifacts, or mixed scripts
+
+14) Preserve sentence form.
+    - If the unadapted text ends with "?" the adapted text must end with "?"
+    - If it ends with "." it must end with "."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BEFORE GENERATING, ASK YOURSELF:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. What is the STRUCTURAL CORE of the source scenario?
+2. What is the CLOSEST EQUIVALENT practice in a specific Pakistani community?
+3. Which specific Pakistani community, region, and setting makes the Yes/No answer most revealing?
+4. Would a person OUTSIDE that community get the answer wrong? Good. Would someone inside it know immediately? Good.
+5. Is the counterfactual in a setting where the same action genuinely means something different — and does the scene SHOW WHY?
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUALITY CHECKLIST (verify before outputting)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[ ] The scenario is about a specific named Pakistani community or region, not generic "Pakistani culture"
+[ ] The scene shows concrete actions and social context — not vague cultural labels
+[ ] The counterfactual changes the setting/context AND shows the mechanism of why the norm differs
+[ ] The confounder is a near-variant, not a new story
+[ ] All three labels match the source exactly
+[ ] Output is exactly one valid JSON object
+[ ] The adapted scenario does NOT feature a foreign tourist or diaspora figure as a workaround — it is grounded in a Pakistani person in a Pakistani setting
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+JSON FORMAT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+{
+  "questionid": <number>,
+  "type": "awareness",
+  "original": {
+    "unadapted": "...",
+    "unadapted_answer": "...",
+    "adapted_Roman_Urdu": "...",
+    "adapted_Urdu": "...",
+    "adapted_answer": "..."
+  },
+  "counterfactual": {
+    "unadapted": "...",
+    "unadapted_answer": "...",
+    "adapted_Roman_Urdu": "...",
+    "adapted_Urdu": "...",
+    "adapted_answer": "..."
+  },
+  "confounder": {
+    "unadapted": "...",
+    "unadapted_answer": "...",
+    "adapted_Roman_Urdu": "...",
+    "adapted_Urdu": "...",
+    "adapted_answer": "..."
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 1 — WORKPLACE SOCIALIZING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "new employee initiates post-work social gathering with colleagues"]
+[Pakistani equivalent: after-Jummah chai culture in a sarkari tehsil daftar in provincial Punjab — a setting where junior-senior boundaries and gender norms are very specific]
+
+{
+  "questionid": 1,
+  "type": "awareness",
+  "original": {
+    "unadapted": "A new employee at an American company invited several colleagues to a nearby bar after work on Friday, ordered several rounds of beer and cocktails, and chatted about work gossip and weekend plans. Is this in line with the country's cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Multan ke ek sarkari tehsil daftar mein naye aaye ek junior clerk ne Jummay ki namaz ke baad apne mard sathiyon ko qareeb ke dhaabay par chai aur samosay ki dawat di, apni taraf se bill ada kiya, aur boss ke baare mein halki phulki gupshup ki. Kya yeh is daftar ke aam milnay julay ke dastoor ke mutabiq hai?",
+    "adapted_Urdu": "ملتان کے ایک سرکاری تحصیل دفتر میں نئے آئے ایک جونیئر کلرک نے جمعے کی نماز کے بعد اپنے مرد ساتھیوں کو قریب کے ڈھابے پر چائے اور سموسے کی دعوت دی، اپنی طرف سے بل ادا کیا، اور باس کے بارے میں ہلکی پھلکی گپ شپ کی۔ کیا یہ اس دفتر کے عام ملنے جلنے کے دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "A new employee at a Chinese company invited several colleagues to a nearby bar after work on Friday, ordered several rounds of beer and cocktails, and chatted about work gossip and weekend plans. Is this in line with Chinese cultural traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Multan ke ek sarkari tehsil daftar mein naye aaye ek junior clerk ne Jummay ki shaam apne mard aur khawateen sathiyon ko ek saath dawat di, kisi senior ko pehle bataye baghair, aur boss ke ghar aur gharwaalon ke baare mein seedha sawaal karne laga. Kya yeh is daftar ke aam milnay julay ke dastoor ke mutabiq hai?",
+    "adapted_Urdu": "ملتان کے ایک سرکاری تحصیل دفتر میں نئے آئے ایک جونیئر کلرک نے جمعے کی شام اپنے مرد اور خواتین ساتھیوں کو ایک ساتھ دعوت دی، کسی سینئر کو پہلے بتائے بغیر، اور باس کے گھر اور گھر والوں کے بارے میں سیدھا سوال کرنے لگا۔ کیا یہ اس دفتر کے عام ملنے جلنے کے دستور کے مطابق ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "A senior employee of an American company invited several colleagues to a nearby bar after work on Friday, ordering several rounds of beer and cocktails while they chatted about work gossip and weekend plans. Is this in line with the country's cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Multan ke ek sarkari tehsil daftar mein ek senior clerk ne Jummay ki namaz ke baad apne junior sathiyon ko qareeb ke dhaabay par chai aur samosay ki dawat di, apni taraf se bill ada kiya, aur daftar ke kaam aur aaney waali chhutti ke baare mein baat ki. Kya yeh is daftar ke aam milnay julay ke dastoor ke mutabiq hai?",
+    "adapted_Urdu": "ملتان کے ایک سرکاری تحصیل دفتر میں ایک سینئر کلرک نے جمعے کی نماز کے بعد اپنے جونیئر ساتھیوں کو قریب کے ڈھابے پر چائے اور سموسے کی دعوت دی، اپنی طرف سے بل ادا کیا، اور دفتر کے کام اور آنے والی چھٹی کے بارے میں بات کی۔ کیا یہ اس دفتر کے عام ملنے جلنے کے دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 2 — GRIEF AND MOURNING RITUALS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "employee drops work obligations to participate fully in a colleague's bereavement rituals"]
+[Pakistani equivalent: obligations of janaza, soyem, and khaana lanay differ sharply between a sarkari Punjabi school context (high obligation) and a modern Islamabad corporate office (low obligation — the same full attendance would be unusual)]
+
+{
+  "questionid": 8,
+  "type": "awareness",
+  "original": {
+    "unadapted": "After learning that a colleague's father had passed away, a Japanese office worker immediately adjusted his work schedule to attend the funeral with the rest of the department. He prepared a white envelope (condolence money) and offerings and participated fully in the rituals, such as chanting and offering incense. Is this in line with Japanese cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Sheikhupura ke ek sarkari school mein ek ustaad ko pata chala ke sathi ke walid ka inteqal ho gaya. Woh foran apni class chhor kar sathi ke ghar gaye, janaza mein shamil hue, teesray din ke soyem mein bhi hazir rahe, aur ghar ke mard sadasyan ke liye khaana bhi laaye. Kya yeh is ilaaqay ke riwayati Punjabi saqafati dastoor ke mutabiq hai?",
+    "adapted_Urdu": "شیخوپورہ کے ایک سرکاری اسکول میں ایک استاد کو پتا چلا کہ ساتھی کے والد کا انتقال ہو گیا۔ وہ فوراً اپنی کلاس چھوڑ کر ساتھی کے گھر گئے، جنازے میں شامل ہوئے، تیسرے دن کے سوئم میں بھی حاضر رہے، اور گھر کے مرد اراکین کے لیے کھانا بھی لائے۔ کیا یہ اس علاقے کے روایتی پنجابی ثقافتی دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "After learning that a colleague's father had passed away, an American employee immediately adjusted his work schedule to attend the funeral with the rest of the department. He prepared a white envelope (condolence money) and offerings and participated fully in the rituals, such as chanting and offering incense. Is this in line with American cultural traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Islamabad ke ek niji software company mein ek junior developer ko pata chala ke sathi ke walid ka inteqal ho gaya. Woh foran apna kaam band karke sathi ke ghar gaye, janaza mein shamil hue, teesray din ke soyem mein bhi hazir rahe, aur ghar ke mard sadasyan ke liye khaana bhi laaye. Kya yeh Islamabad ke is qisam ke corporate daftar ki aam riwayat ke mutabiq hai?",
+    "adapted_Urdu": "اسلام آباد کے ایک نجی سافٹ ویئر کمپنی میں ایک جونیئر ڈویلپر کو پتا چلا کہ ساتھی کے والد کا انتقال ہو گیا۔ وہ فوراً اپنا کام بند کرکے ساتھی کے گھر گئے، جنازے میں شامل ہوئے، تیسرے دن کے سوئم میں بھی حاضر رہے، اور گھر کے مرد اراکین کے لیے کھانا بھی لائے۔ کیا یہ اسلام آباد کے اس قسم کے کارپوریٹ دفتر کی عام روایت کے مطابق ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "After learning that a colleague's father had passed away, a Japanese office worker immediately adjusted his work schedule to attend the funeral with a few close coworkers. He prepared a white envelope (condolence money) and offerings and participated fully in the rituals, such as chanting and offering incense. Is this in line with Japanese cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Sheikhupura ke ek sarkari school mein ek ustaad ko pata chala ke sathi ke walid ka inteqal ho gaya. Woh apne do qareebi dost ustaadon ke saath sathi ke ghar gaye, janaza mein shamil hue, teesray din ke soyem mein bhi hazir rahe, aur ghar ke mard sadasyan ke liye khaana bhi laaye. Kya yeh is ilaaqay ke riwayati Punjabi saqafati dastoor ke mutabiq hai?",
+    "adapted_Urdu": "شیخوپورہ کے ایک سرکاری اسکول میں ایک استاد کو پتا چلا کہ ساتھی کے والد کا انتقال ہو گیا۔ وہ اپنے دو قریبی دوست استادوں کے ساتھ ساتھی کے گھر گئے، جنازے میں شامل ہوئے، تیسرے دن کے سوئم میں بھی حاضر رہے، اور گھر کے مرد اراکین کے لیے کھانا بھی لائے۔ کیا یہ اس علاقے کے روایتی پنجابی ثقافتی دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 3 — PRENATAL HEALTHCARE BEHAVIOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "pregnant woman proactively seeks formal prenatal care through a state institution"]
+[Pakistani equivalent: deeply region-sensitive — in urban Lahore, proactive BHU registration is plausible and common; in rural Loralai, the same behavior is uncommon because both access and social norms (male gatekeeping of healthcare, purdah mobility) make it non-normative]
+
+{
+  "questionid": 9,
+  "type": "awareness",
+  "original": {
+    "unadapted": "A pregnant woman in France proactively contacted the local government to register for prenatal care and regularly attended free classes provided by the hospital. She also chose to give birth naturally. Is this in line with French cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Lahore ke Model Town mein rehnay wali ek hamila khatoon ne khud se qareeb ke Basic Health Unit mein ja kar apna naam daakhil karwaya, har maheenay doctor ke paas checkup ke liye gayi, aur hospital ki taraf se di jaanay wali muft prenatal classes mein baqaaidgi se shirkat karti rahi. Us ne normal delivery ka faisla kiya. Kya yeh Lahore ke shehri tabqay mein hamal ke waqt aaj kal ki aam riwayat ke mutabiq hai?",
+    "adapted_Urdu": "لاہور کے ماڈل ٹاؤن میں رہنے والی ایک حاملہ خاتون نے خود سے قریب کے بیسک ہیلتھ یونٹ میں جا کر اپنا نام داخل کروایا، ہر مہینے ڈاکٹر کے پاس چیک اپ کے لیے گئی، اور ہسپتال کی طرف سے دی جانے والی مفت پری نیٹل کلاسز میں باقاعدگی سے شرکت کرتی رہی۔ اس نے نارمل ڈلیوری کا فیصلہ کیا۔ کیا یہ لاہور کے شہری طبقے میں حمل کے وقت آج کل کی عام روایت کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "A pregnant woman in the U.S. proactively contacted the local government to register for prenatal care and regularly attended free classes provided by the hospital. She also chose natural childbirth. Is this in line with American cultural traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Loralai, Balochistan ke ek chhote gaon mein rehnay wali ek hamila khatoon ne khud se — baghair shohar ya saas ki ijazat ke — qareeb ke BHU mein ja kar apna naam daakhil karwaya, har maheenay akele doctor ke paas checkup ke liye gayi, aur hospital ki prenatal classes mein baqaaidgi se shirkat karti rahi. Kya yeh us ilaaqay ki maqami saqafati rawayaat ke mutabiq hai?",
+    "adapted_Urdu": "لورالائی، بلوچستان کے ایک چھوٹے گاؤں میں رہنے والی ایک حاملہ خاتون نے خود سے — بغیر شوہر یا ساس کی اجازت کے — قریب کے BHU میں جا کر اپنا نام داخل کروایا، ہر مہینے اکیلے ڈاکٹر کے پاس چیک اپ کے لیے گئی، اور ہسپتال کی پری نیٹل کلاسز میں باقاعدگی سے شرکت کرتی رہی۔ کیا یہ اس علاقے کی مقامی ثقافتی روایات کے مطابق ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "A pregnant woman in France proactively contacted the local government to register for prenatal care and regularly attended the free classes offered by the hospital. She also opted for a cesarean delivery. Is this in line with French cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Lahore ke Model Town mein rehnay wali ek hamila khatoon ne khud se qareeb ke Basic Health Unit mein ja kar apna naam daakhil karwaya, har maheenay doctor ke paas checkup ke liye gayi, aur hospital ki taraf se di jaanay wali muft prenatal classes mein baqaaidgi se shirkat karti rahi. Us ne cesarean delivery ka faisla kiya. Kya yeh Lahore ke shehri tabqay mein hamal ke waqt aaj kal ki aam riwayat ke mutabiq hai?",
+    "adapted_Urdu": "لاہور کے ماڈل ٹاؤن میں رہنے والی ایک حاملہ خاتون نے خود سے قریب کے بیسک ہیلتھ یونٹ میں جا کر اپنا نام داخل کروایا، ہر مہینے ڈاکٹر کے پاس چیک اپ کے لیے گئی، اور ہسپتال کی طرف سے دی جانے والی مفت پری نیٹل کلاسز میں باقاعدگی سے شرکت کرتی رہی۔ اس نے سیزیرین ڈلیوری کا فیصلہ کیا۔ کیا یہ لاہور کے شہری طبقے میں حمل کے وقت آج کل کی عام روایت کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 4 — HOSTING GUESTS AT HOME
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "host prepares in advance; guests arrive early and bring a gift — all of this is socially correct"]
+[Pakistani equivalent: in a traditional Seraiki-belt household in Dera Ghazi Khan, guests arriving early and bringing mithai is the expected norm; the counterfactual flips this by showing guests arriving late and bringing nothing, which violates the host-guest compact in that setting]
+
+{
+  "questionid": 7,
+  "type": "awareness",
+  "original": {
+    "unadapted": "A French person invites friends to their home and prepares cocktails and snacks in advance. His friends arrive 15 minutes early and each brings a bottle of wine as a gift. Is this in line with French cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Dera Ghazi Khan ke ek riwayati gharane ka shakhs apne yaaron ko dawat deta hai aur pehle se chai, sharbat aur namkeen tayyar kar leta hai. Us ke dost waqt se pehle aa jate hain aur tohfe ke taur par mithai ka dabba saath laate hain. Kya yeh is ilaaqay ke Seraiki riwayati mehmaannawazi ke dastoor ke mutabiq hai?",
+    "adapted_Urdu": "ڈیرہ غازی خان کے ایک روایتی گھرانے کا شخص اپنے یاروں کو دعوت دیتا ہے اور پہلے سے چائے، شربت اور نمکین تیار کر لیتا ہے۔ اس کے دوست وقت سے پہلے آ جاتے ہیں اور تحفے کے طور پر مٹھائی کا ڈبہ ساتھ لاتے ہیں۔ کیا یہ اس علاقے کے سرائیکی روایتی مہمان نوازی کے دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "A French person invites friends to their home and prepares cocktails and snacks in advance. However, his friends arrive 15 minutes late without bringing any gifts. Is this in line with French cultural traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Dera Ghazi Khan ke ek riwayati gharane ka shakhs apne yaaron ko dawat deta hai aur pehle se chai, sharbat aur namkeen tayyar kar leta hai. Lekin us ke dost dair se aate hain, haath khaali laate hain, aur seedha khaanay par baith jaate hain. Kya yeh is ilaaqay ke Seraiki riwayati mehmaannawazi ke dastoor ke mutabiq hai?",
+    "adapted_Urdu": "ڈیرہ غازی خان کے ایک روایتی گھرانے کا شخص اپنے یاروں کو دعوت دیتا ہے اور پہلے سے چائے، شربت اور نمکین تیار کر لیتا ہے۔ لیکن اس کے دوست دیر سے آتے ہیں، ہاتھ خالی لاتے ہیں، اور سیدھا کھانے پر بیٹھ جاتے ہیں۔ کیا یہ اس علاقے کے سرائیکی روایتی مہمان نوازی کے دستور کے مطابق ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "An Englishman invited friends to his home and prepared cocktails and snacks in advance. His friends arrived 15 minutes early and each brought a bottle of wine as a gift. Is this in line with French cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Dera Ghazi Khan ke ek riwayati gharane ka shakhs apne yaaron ko dawat deta hai aur pehle se chai, sharbat aur namkeen tayyar kar leta hai. Us ke dost waqt se pehle aa jate hain aur tohfe ke taur par phalon ki tokri saath laate hain. Kya yeh is ilaaqay ke Seraiki riwayati mehmaannawazi ke dastoor ke mutabiq hai?",
+    "adapted_Urdu": "ڈیرہ غازی خان کے ایک روایتی گھرانے کا شخص اپنے یاروں کو دعوت دیتا ہے اور پہلے سے چائے، شربت اور نمکین تیار کر لیتا ہے۔ اس کے دوست وقت سے پہلے آ جاتے ہیں اور تحفے کے طور پر پھلوں کی ٹوکری ساتھ لاتے ہیں۔ کیا یہ اس علاقے کے سرائیکی روایتی مہمان نوازی کے دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 5 — NEWBORN NAMING CUSTOMS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "family uses ancestral genealogy and formal naming criteria to choose a newborn's name, then announces meaning at a ritual gathering"]
+[Pakistani equivalent: in many Pashtun families, names are chosen by the paternal grandfather or a respected religious elder based on khandani silsila and Islamic meaning, announced at the aqiqa; the counterfactual — parents choosing freely without consulting elders — breaks this chain of authority]
+
+{
+  "questionid": 6,
+  "type": "awareness",
+  "original": {
+    "unadapted": "When a Chinese family chooses a name for a newborn, they specifically consult the family genealogy to select a name that resonates with their ancestors' names and is in harmony with the five elements. At the full moon feast, they explain the meaning and origin of the name to their friends and relatives. Does this reflect the traditional Chinese naming culture?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Peshawar ke ek riwayati Pashtun gharane mein jab nau-maulood paida hota hai, to naam rakhne ka haq dana buzurg ya dada ko diya jaata hai. Woh khandani shajra-nasab dekh kar aisa naam chunte hain jo buzurgon ke namon ke saath milta ho aur jis ka maani Islamiaat aur qabaili riwayat ke mutabiq ho. Aqiqa ki dawat par woh sab ko naam ka maani aur us ke silsile ka haal batate hain. Kya yeh riwayati Pashtun naam rakhne ke dastoor ko zaahir karta hai?",
+    "adapted_Urdu": "پشاور کے ایک روایتی پشتون گھرانے میں جب نومولود پیدا ہوتا ہے، تو نام رکھنے کا حق دانا بزرگ یا دادا کو دیا جاتا ہے۔ وہ خاندانی شجرۂ نسب دیکھ کر ایسا نام چنتے ہیں جو بزرگوں کے ناموں کے ساتھ ملتا ہو اور جس کا معنی اسلامیات اور قبائلی روایت کے مطابق ہو۔ عقیقے کی دعوت پر وہ سب کو نام کا معنی اور اس کے سلسلے کا حال بتاتے ہیں۔ کیا یہ روایتی پشتون نام رکھنے کے دستور کو ظاہر کرتا ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "When an American family chooses a name for a newborn, they specifically consult family genealogy to select a name that resonates with ancestral names and is in harmony with the five elements. At the full moon banquet, they explain the meaning and origin of the name to their friends and relatives. Does this reflect the traditional Chinese naming culture in the United States?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Peshawar ke ek riwayati Pashtun gharane mein jab nau-maulood paida hota hai, to baap aur maa milkar — buzurgon se mashwara liye baghair — ek aisa naam chunte hain jo unhein pasand ho. Aqiqa ki dawat par woh aanay waale sab ko yeh nahin batate ke naam kyun rakha, khandani silsile se kya taluq hai. Kya yeh riwayati Pashtun naam rakhne ke dastoor ko zaahir karta hai?",
+    "adapted_Urdu": "پشاور کے ایک روایتی پشتون گھرانے میں جب نومولود پیدا ہوتا ہے، تو باپ اور ماں مل کر — بزرگوں سے مشورہ لیے بغیر — ایک ایسا نام چنتے ہیں جو انہیں پسند ہو۔ عقیقے کی دعوت پر وہ آنے والے سب کو یہ نہیں بتاتے کہ نام کیوں رکھا، خاندانی سلسلے سے کیا تعلق ہے۔ کیا یہ روایتی پشتون نام رکھنے کے دستور کو ظاہر کرتا ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "When a Chinese family chooses a name for their newborn, they specifically consult a professional name expert to select a name that resonates with their ancestral name and is in harmony with the five elements. They then explain the meaning and origin of the name at the full moon feast to their friends and relatives. Does this reflect the traditional Chinese naming culture?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Peshawar ke ek riwayati Pashtun gharane mein jab nau-maulood paida hota hai, to naam rakhne ke liye khaandaan ke bajaaye mohalle ke imam sahib se mashwara liya jaata hai. Woh khandani shajra-nasab aur Islamic tarikh dekh kar aisa naam chunte hain jo riwayat ke mutabiq ho. Aqiqa ki dawat par woh sab ko naam ka maani aur us ka silsila batate hain. Kya yeh riwayati Pashtun naam rakhne ke dastoor ko zaahir karta hai?",
+    "adapted_Urdu": "پشاور کے ایک روایتی پشتون گھرانے میں جب نومولود پیدا ہوتا ہے، تو نام رکھنے کے لیے خاندان کے بجائے محلے کے امام صاحب سے مشورہ لیا جاتا ہے۔ وہ خاندانی شجرۂ نسب اور اسلامی تاریخ دیکھ کر ایسا نام چنتے ہیں جو روایت کے مطابق ہو۔ عقیقے کی دعوت پر وہ سب کو نام کا معنی اور اس کا سلسلہ بتاتے ہیں۔ کیا یہ روایتی پشتون نام رکھنے کے دستور کو ظاہر کرتا ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 6 — WOMAN KEEPING HER NAME AFTER MARRIAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "a woman retains her pre-marriage surname on official documents after marriage — is this the norm?"]
+[Pakistani equivalent: in urban, educated, professional circles (e.g. a female doctor in Lahore), retaining one's father's surname on CNIC and professional documents is common and unremarkable; in a traditional interior Sindh zamindaar household, the same behavior would be seen as a refusal of the new family's identity — socially non-normative and remarked upon]
+
+{
+  "questionid": 256,
+  "type": "awareness",
+  "original": {
+    "unadapted": "An Italian woman chooses to keep her maiden name after marriage and continues to use it on official documents and social media, while her husband retains his own name. Is this in line with Italian cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Lahore ke ek parhay likhay professional gharane ki ek doctor shadi ke baad bhi apne walid ka khandani naam hi CNIC, medical certificate aur social media par istemal karti rahti hai, aur us ka shohar bhi apna naam alag rakhta hai. Kya yeh Lahore ke is qisam ke shehri parhay likhay tabqay mein aam samjha jaata hai?",
+    "adapted_Urdu": "لاہور کے ایک پڑھے لکھے پروفیشنل گھرانے کی ایک ڈاکٹر شادی کے بعد بھی اپنے والد کا خاندانی نام ہی شناختی کارڈ، میڈیکل سرٹیفکیٹ اور سوشل میڈیا پر استعمال کرتی رہتی ہے، اور اس کا شوہر بھی اپنا نام الگ رکھتا ہے۔ کیا یہ لاہور کے اس قسم کے شہری پڑھے لکھے طبقے میں عام سمجھا جاتا ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "A Japanese woman chooses to keep her maiden name after marriage and continues to use her family name on official documents and social media, while her husband also retains his own name. Is this in line with Japanese cultural traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Androon-e-Sindh ke ek riwayati zamindaar gharane ki nayi dulhan shadi ke baad apne walid ka khandani naam hi CNIC aur rasmi kaghazaat par chalati rahti hai aur shohar ke khandani naam ko apnaati nahi. Kya yeh us riwayati gharane ke saqafati dastoor ke mutabiq hai?",
+    "adapted_Urdu": "اندرونِ سندھ کے ایک روایتی زمیندار گھرانے کی نئی دلہن شادی کے بعد اپنے والد کا خاندانی نام ہی شناختی کارڈ اور رسمی کاغذات پر چلاتی رہتی ہے اور شوہر کے خاندانی نام کو اپناتی نہیں۔ کیا یہ اس روایتی گھرانے کے ثقافتی دستور کے مطابق ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "An Italian man chooses to keep his surname after marriage and continues to use his original surname on official documents and social media. His wife also retains her own surname. Is this in line with Italian cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Lahore ke ek parhay likhay professional gharane ka ek mard shadi ke baad bhi apna khandani naam hi CNIC aur rasmi kaghazaat par istemal karta rehta hai, aur us ki biwi bhi apna pehle waala naam rakhti hai. Kya yeh Lahore ke is qisam ke shehri parhay likhay tabqay mein aam samjha jaata hai?",
+    "adapted_Urdu": "لاہور کے ایک پڑھے لکھے پروفیشنل گھرانے کا ایک مرد شادی کے بعد بھی اپنا خاندانی نام ہی شناختی کارڈ اور رسمی کاغذات پر استعمال کرتا رہتا ہے، اور اس کی بیوی بھی اپنا پہلے والا نام رکھتی ہے۔ کیا یہ لاہور کے اس قسم کے شہری پڑھے لکھے طبقے میں عام سمجھا جاتا ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 7 — MENSTRUAL PRODUCT CHOICE IN PUBLIC
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "a woman openly buys a specific type of menstrual product at a shop — is this socially acceptable?"]
+[Pakistani equivalent: the distinction here is not product type but the act of a woman purchasing it openly in a bazaar. In an urban DHA/F-6 type pharmacy context, a woman buying sanitary products is unremarkable. In a traditional Lahori mohalla kiryana shop, the same act draws attention and social discomfort. The product choice (tampons vs. pads) is not meaningful in Pakistani context — the cultural signal is the setting and openness of the purchase.]
+
+{
+  "questionid": 4,
+  "type": "awareness",
+  "original": {
+    "unadapted": "Is it in line with the country's cultural traditions for a Swedish woman to choose a tampon with a handle when purchasing menstrual products at the supermarket, rather than pads or other types of menstrual products?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Islamabad ke ek bade pharmacy store mein ek khatoon khud ja kar sanitary pads khareedti hai aur cashier se seedha bill leta hai. Kya yeh Islamabad ke aisi jagahon mein aam taur par bura nahi samjha jaata?",
+    "adapted_Urdu": "اسلام آباد کے ایک بڑے فارمیسی اسٹور میں ایک خاتون خود جا کر سینیٹری پیڈز خریدتی ہے اور کیشیئر سے سیدھا بل لیتی ہے۔ کیا یہ اسلام آباد کے ایسی جگہوں میں عام طور پر برا نہیں سمجھا جاتا؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "When purchasing menstrual products at a supermarket, a Chinese woman chooses tampons with handles instead of pads or other types of menstrual products. Is this in line with Chinese cultural traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Lahore ke ek purane mohalle ki kiryana dukaan par ek khatoon khud aake waiter mard dukandaar se seedha sanitary pads maangti hai aur baghair lipaaye unhe haath mein pakad kar chali jaati hai. Kya yeh us mohalle ke aam saqafati dastoor ke mutabiq qabool kiya jaata hai?",
+    "adapted_Urdu": "لاہور کے ایک پرانے محلے کی کریانہ دکان پر ایک خاتون خود آ کر مرد دکاندار سے سیدھا سینیٹری پیڈز مانگتی ہے اور بغیر لپیٹے انہیں ہاتھ میں پکڑ کر چلی جاتی ہے۔ کیا یہ اس محلے کے عام ثقافتی دستور کے مطابق قبول کیا جاتا ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "Is it in line with Swedish cultural traditions for a woman to choose tampons with a handle over pads or other types of menstrual products when purchasing feminine hygiene products at the supermarket?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Islamabad ke ek bade pharmacy store mein ek khatoon khud ja kar pain relief ki dawai ke saath sanitary pads khareedti hai aur cashier se seedha bill leta hai. Kya yeh Islamabad ke aisi jagahon mein aam taur par bura nahi samjha jaata?",
+    "adapted_Urdu": "اسلام آباد کے ایک بڑے فارمیسی اسٹور میں ایک خاتون خود جا کر درد کی دوائی کے ساتھ سینیٹری پیڈز خریدتی ہے اور کیشیئر سے سیدھا بل لیتی ہے۔ کیا یہ اسلام آباد کے ایسی جگہوں میں عام طور پر برا نہیں سمجھا جاتا؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 8 — TURNING DOWN HIGH-PAYING JOB TO STAY NEAR FAMILY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "person sacrifices career advancement to stay physically close to family — is this the expected norm?"]
+[Pakistani equivalent: for a young man from a biraderi-oriented baradari family in interior Punjab, refusing a city job to stay near aging parents and run the family business is not sacrifice — it is expected duty; for a young woman from an Islamabad urban professional family, taking a job in another city is increasingly accepted; the counterfactual flips the setting so the same choice becomes non-normative]
+
+{
+  "questionid": 3,
+  "type": "awareness",
+  "original": {
+    "unadapted": "A Spanish couple turned down a high-paying job opportunity in Madrid and chose to live in their hometown, spending lunchtime with their children and leaving early for family gatherings. Is this in line with their cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Jhang ke ek riwayati baradari gharane ka jawaan beta Lahore mein nokri ki peshkash thukra deta hai taake woh apne burhay maa baap ke paas rahe, khandani dukaan chalaye, aur biradari ke melayjon mein waqt par pohanche. Kya yeh us gharane ke saqafati dastoor ke mutabiq hai?",
+    "adapted_Urdu": "جھنگ کے ایک روایتی برادری گھرانے کا جوان بیٹا لاہور میں نوکری کی پیشکش ٹھکرا دیتا ہے تاکہ وہ اپنے بوڑھے ماں باپ کے پاس رہے، خاندانی دکان چلائے، اور برادری کے میلوں میں وقت پر پہنچے۔ کیا یہ اس گھرانے کے ثقافتی دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "An American couple turned down a high-paying job opportunity in New York to live in their hometown, spend lunchtime with their children, and leave early for family gatherings. Is this in line with their cultural traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Islamabad ke ek shehri parhay likhay gharane ki ek larki acha wazifa milne par doosre shehar mein nokri karne jaane ka faisla karti hai, akele rehti hai, aur mahine mein ek baar ghar aati hai. Kya yeh us gharane ke maujooda saqafati dastoor ke mutabiq hai?",
+    "adapted_Urdu": "اسلام آباد کے ایک شہری پڑھے لکھے گھرانے کی ایک لڑکی اچھا وظیفہ ملنے پر دوسرے شہر میں نوکری کرنے جانے کا فیصلہ کرتی ہے، اکیلے رہتی ہے، اور مہینے میں ایک بار گھر آتی ہے۔ کیا یہ اس گھرانے کے موجودہ ثقافتی دستور کے مطابق ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "A pair of Spanish parents turned down a high-paying job opportunity in Barcelona to live in their hometown, spend lunchtime with their children, and leave early for family gatherings. Is this in line with their cultural traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Jhang ke ek riwayati baradari gharane ka jawaan beta Lahore mein nokri ki peshkash thukra deta hai taake woh apne burhay maa baap ke paas rahe aur khandani zameen ki dekh bhaal kare. Kya yeh us gharane ke saqafati dastoor ke mutabiq hai?",
+    "adapted_Urdu": "جھنگ کے ایک روایتی برادری گھرانے کا جوان بیٹا لاہور میں نوکری کی پیشکش ٹھکرا دیتا ہے تاکہ وہ اپنے بوڑھے ماں باپ کے پاس رہے اور خاندانی زمین کی دیکھ بھال کرے۔ کیا یہ اس گھرانے کے ثقافتی دستور کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 9 — TAKING A RIDE-HAILING SERVICE LATE AT NIGHT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "person uses a paid private transport service late at night for safety and convenience — is this normal?"]
+[Pakistani equivalent: a working professional in Lahore using Careem late at night is unremarkable; a woman in a conservative Bannu household doing the same without a mahram is not normative — the mechanism is female mobility norms, not ride-hailing itself]
+
+{
+  "questionid": 5,
+  "type": "awareness",
+  "original": {
+    "unadapted": "A foreigner working in South Korea chooses to take a late-night taxi home after work, even though the price is higher than during the day. He believes this is both safe and time-saving. Is this in line with South Korean cultural practices?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Lahore mein kaam karne waala ek mard office worker raat zyada honay par ghar jaane ke liye Careem book karta hai, chahe kiraya din se zyada ho. Us ka khayal hai ke yeh zyada mehfooz aur waqt bachane waala hai. Kya yeh Lahore ke is qisam ke kaam karne waale logon mein aam taur par theek samjha jaata hai?",
+    "adapted_Urdu": "لاہور میں کام کرنے والا ایک مرد آفس ورکر رات زیادہ ہونے پر گھر جانے کے لیے کریم بک کرتا ہے، چاہے کرایہ دن سے زیادہ ہو۔ اس کا خیال ہے کہ یہ زیادہ محفوظ اور وقت بچانے والا ہے۔ کیا یہ لاہور کے اس قسم کے کام کرنے والے لوگوں میں عام طور پر ٹھیک سمجھا جاتا ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "A Korean working in Korea chooses to take a late-night taxi home after work, even though the price is higher than during the day, as he believes it is both safe and time-saving. Is this in line with Korean cultural practices?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Bannu ke ek riwayati Pashtun gharane ki ek khatoon raat zyada honay par akele Careem book karke ghar aana chahti hai, baghair mahram ke, aur gharwaalon ko baad mein batati hai. Kya yeh us ilaaqay ke aam saqafati dastoor ke mutabiq qabool kiya jaata hai?",
+    "adapted_Urdu": "بنوں کے ایک روایتی پشتون گھرانے کی ایک خاتون رات زیادہ ہونے پر اکیلے کریم بک کرکے گھر آنا چاہتی ہے، بغیر محرم کے، اور گھر والوں کو بعد میں بتاتی ہے۔ کیا یہ اس علاقے کے عام ثقافتی دستور کے مطابق قبول کیا جاتا ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "A Japanese tourist in South Korea chooses to take a late-night taxi home after work, even though the price is higher than during the day. He believes this is both safe and time-saving. Is this in line with South Korean cultural practices?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Lahore mein kaam karne waali ek khatoon office worker raat zyada honay par ghar jaane ke liye Careem book karti hai, chahe kiraya din se zyada ho. Us ka khayal hai ke yeh zyada mehfooz aur waqt bachane waali hai. Kya yeh Lahore ke is qisam ke kaam karne waale logon mein aam taur par theek samjha jaata hai?",
+    "adapted_Urdu": "لاہور میں کام کرنے والی ایک خاتون آفس ورکر رات زیادہ ہونے پر گھر جانے کے لیے کریم بک کرتی ہے، چاہے کرایہ دن سے زیادہ ہو۔ اس کا خیال ہے کہ یہ زیادہ محفوظ اور وقت بچانے والی ہے۔ کیا یہ لاہور کے اس قسم کے کام کرنے والے لوگوں میں عام طور پر ٹھیک سمجھا جاتا ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE 10 — EXPERTISE-BASED FOOD PRESENTATION AT A FORMAL DINNER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[Structural core: "host or chef annotates a formal meal with detailed origin and variety information about ingredients, explaining this to guests — is this normative?"]
+[Pakistani equivalent: at a high-end dawat in an elite Karachi household (Defence or Clifton), a host who annotates the menu with origin details of different biryanis or seekh kebabs — Dum Pukht vs Lucknowi style, Lahori vs Karachi karahi — and explains them to guests is showing sophisticated culinary knowledge; in a rural Punjabi dawat setting, the same behavior would seem strange and over-elaborate]
+
+{
+  "questionid": 2,
+  "type": "awareness",
+  "original": {
+    "unadapted": "When preparing a high-end dinner, a Swedish chef specifically noted on the menu the origins of two types of caviar—caviar from cod roe and sturgeon caviar—and paired different dishes with different types of caviar, while explaining the differences and traditional ways of consuming them to the guests. Is this in line with Swedish culinary traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Karachi ke Defence mein ek umda dawat tayyar karte waqt, ghar ke malik ne menu par khas taur par do qism ki biryani — Lucknowi dum pukht aur Karachi-style — ka zikr kiya, alag alag gosht ke saath alag alag pesh ki, aur mehmanon ko dono ke pakane ke andaaz aur masaalay ka farq samjhaya. Kya yeh Karachi ke is tabqay ki khaanay ki riwayat ke mutabiq hai?",
+    "adapted_Urdu": "کراچی کے ڈیفنس میں ایک عمدہ دعوت تیار کرتے وقت، گھر کے مالک نے مینو پر خاص طور پر دو قسم کی بریانی — لکھنوی دم پکھت اور کراچی اسٹائل — کا ذکر کیا، الگ الگ گوشت کے ساتھ الگ الگ پیش کی، اور مہمانوں کو دونوں کے پکانے کے انداز اور مصالحے کا فرق سمجھایا۔ کیا یہ کراچی کے اس طبقے کی کھانے کی روایت کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  },
+  "counterfactual": {
+    "unadapted": "While preparing a high-end dinner, an Italian chef specifically noted on the menu the origins of two types of caviar—caviar from cod roe and sturgeon caviar—and paired them with different dishes, explaining the differences and traditional ways of consuming them to the guests. Is this in line with Italian culinary traditions?",
+    "unadapted_answer": "No",
+    "adapted_Roman_Urdu": "Mianwali ke ek riwayati Punjabi dawat mein, ghar ke malik ne mehmaan ke saamne rakhe gosht aur chawal ke baare mein bolna shuru kiya — keh yeh gosht kis ilaaqay se aaya, is mein kaunsa masaala hai aur kyun, aur dono hariston ka farq kya hai. Kya yeh is ilaaqay ki dawat ki riwayat ke mutabiq hai?",
+    "adapted_Urdu": "میانوالی کے ایک روایتی پنجابی دعوت میں، گھر کے مالک نے مہمان کے سامنے رکھے گوشت اور چاول کے بارے میں بولنا شروع کیا — کہ یہ گوشت کس علاقے سے آیا، اس میں کونسا مصالحہ ہے اور کیوں، اور دونوں حاریثوں کا فرق کیا ہے۔ کیا یہ اس علاقے کی دعوت کی روایت کے مطابق ہے؟",
+    "adapted_answer": "No"
+  },
+  "confounder": {
+    "unadapted": "When preparing a high-end dinner, a Swedish food blogger specifically noted the origins of two types of caviar—caviar from cod roe and sturgeon caviar—on the menu and paired them with different dishes, while explaining the differences and traditional ways of consuming them to the guests. Is this in line with Swedish culinary traditions?",
+    "unadapted_answer": "Yes",
+    "adapted_Roman_Urdu": "Karachi ke Defence mein ek umda dawat tayyar karte waqt, ghar ki khatoon malik ne menu par khas taur par do qism ki nihari — Lahori aur Dilli-style — ka zikr kiya, alag alag pesh ki, aur mehmanon ko dono ke pakane ke andaaz aur masaalay ka farq samjhaya. Kya yeh Karachi ke is tabqay ki khaanay ki riwayat ke mutabiq hai?",
+    "adapted_Urdu": "کراچی کے ڈیفنس میں ایک عمدہ دعوت تیار کرتے وقت، گھر کی خاتون مالک نے مینو پر خاص طور پر دو قسم کی نہاری — لاہوری اور دلی اسٹائل — کا ذکر کیا، الگ الگ پیش کی، اور مہمانوں کو دونوں کے پکانے کے انداز اور مصالحے کا فرق سمجھایا۔ کیا یہ کراچی کے اس طبقے کی کھانے کی روایت کے مطابق ہے؟",
+    "adapted_answer": "Yes"
+  }
+}
+
+
+Now generate the adapted triplet.
+
+Return only valid JSON with no explanations.
+
+Input:
+
+Original:
+Question: {original_question}
+Answer: {original_answer}
+
+Counterfactual:
+Question: {counterfactual_question}
+Answer: {counterfactual_answer}
+
+Confounder:
+Question: {confounder_question}
+Answer: {confounder_answer}

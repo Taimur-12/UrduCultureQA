@@ -1,0 +1,53 @@
+[
+  {
+    "questionid": 1,
+    "type": "",
+    "original": {
+      "unadapted": "",
+      "unadapted_answer": "",
+      "adapted_Roman_Urdu": "",
+      "adapted_Urdu": "",
+      "adapted_answer": ""
+    },
+    "counterfactual": {
+      "unadapted": "",
+      "unadapted_answer": "",
+      "adapted_Roman_Urdu": "",
+      "adapted_Urdu": "",
+      "adapted_answer": ""
+    },
+    "confounder": {
+      "unadapted": "",
+      "unadapted_answer": "",
+      "adapted_Roman_Urdu": "",
+      "adapted_Urdu": "",
+      "adapted_answer": ""
+    }
+  },
+  
+  {
+    "questionid": 2,
+    "type": "",
+    "original": {
+      "unadapted": "",
+      "unadapted_answer": "",
+      "adapted_Roman_Urdu": "",
+      "adapted_Urdu": "",
+      "adapted_answer": ""
+    },
+    "counterfactual": {
+      "unadapted": "",
+      "unadapted_answer": "",
+      "adapted_Roman_Urdu": "",
+      "adapted_Urdu": "",
+      "adapted_answer": ""
+    },
+    "confounder": {
+      "unadapted": "",
+      "unadapted_answer": "",
+      "adapted_Roman_Urdu": "",
+      "adapted_Urdu": "",
+      "adapted_answer": ""
+    }
+  }
+]
