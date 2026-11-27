@@ -145,6 +145,15 @@ inter-annotator agreement, are reported in Section 3 and Appendix C of the paper
 
 ---
 
+## License
+
+Code is released under the MIT License; the dataset, annotations, prompts and results are
+released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE).
+The items are adapted from [MCEval](https://github.com/huangshulin123/MCEval), and their use is
+also subject to any terms of the original MCEval release.
+
+---
+
 ## Citation
 
 ```bibtex
